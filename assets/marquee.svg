@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="Tech stack ticker">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.10" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="0.90" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="edge"><rect width="1200" height="64" fill="url(#fade)"/></mask>
+  </defs>
+  <rect width="1200" height="64" rx="16" fill="#0B0914"/>
+  <g mask="url(#edge)">
+    <g font-family="'SF Mono',Menlo,Consolas,monospace" font-size="14" letter-spacing="3" fill="#A79FC8">
+      <g>
+        <text x="0" y="38" textLength="1200" lengthAdjust="spacing">TYPESCRIPT · REACT · PYTHON · NODE.JS · FIREBASE · SUPABASE · TAILWIND · VITE · VERCEL · DOCKER ·</text>
+        <text x="1200" y="38" textLength="1200" lengthAdjust="spacing">TYPESCRIPT · REACT · PYTHON · NODE.JS · FIREBASE · SUPABASE · TAILWIND · VITE · VERCEL · DOCKER ·</text>
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="28s" repeatCount="indefinite"/>
+      </g>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="63" rx="16" fill="none" stroke="#FFFFFF" stroke-opacity="0.10"/>
+</svg>
