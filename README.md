@@ -80,7 +80,7 @@ More on my [repositories](https://github.com/biswasnirmalya48-lgtm?tab=repositor
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=biswasnirmalya48-lgtm&bg_color=0B0914&color=C9C3E0&line=7C5CFF&point=22D3EE&area=true&area_color=7C5CFF&hide_border=true&radius=16" alt="Activity graph" />
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=biswasnirmalya48-lgtm&bg_color=0B0914&color=C9C3E0&line=7C5CFF&point=22D3EE&area=true&area_color=7C5CFF&hide_border=true&radius=16" alt="Activity graph" />
 
 </div>
 
