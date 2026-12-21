@@ -37,6 +37,14 @@ Most of my projects start as a small problem I hit myself. Then they grow into a
 | **Abohaoa** | Weather and mood on one small page. | [biswasnirmalya48-lgtm.github.io/Abohaoa](https://biswasnirmalya48-lgtm.github.io/Abohaoa/) |
 | **Portfolio** | My site: work, skills, process, contact. | [nirmalya-biswas.vercel.app](https://nirmalya-biswas.vercel.app) |
 
+<img width="100%" src="./assets/label-status.svg" alt="On the workbench" />
+
+<div align="center">
+
+<img width="100%" src="./assets/status.svg" alt="Now on the workbench: NutriDoc" />
+
+</div>
+
 <img width="100%" src="./assets/label-numbers.svg" alt="Numbers" />
 
 <div align="center">
@@ -68,6 +76,8 @@ Most of my projects start as a small problem I hit myself. Then they grow into a
 </picture>
 
 </div>
+
+<img width="100%" src="./assets/label-hello.svg" alt="Say hello" />
 
 <br/>
 
