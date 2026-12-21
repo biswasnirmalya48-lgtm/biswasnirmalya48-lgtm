@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Let's build something">
+  <defs>
+    <linearGradient id="fg" x1="0" y1="0" x2="1200" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0A0912"/>
+      <stop offset="1" stop-color="#120E22"/>
+    </linearGradient>
+    <linearGradient id="ft" x1="300" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EDE8FF"/>
+      <stop offset="1" stop-color="#B9A6FF"/>
+    </linearGradient>
+    <linearGradient id="fl" x1="420" y1="0" x2="780" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7C5CFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="150" rx="24" fill="url(#fg)"/>
+  <rect x="0.5" y="0.5" width="1199" height="149" rx="24" fill="none" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <text x="600" y="62" text-anchor="middle" font-family="'SF Mono',Menlo,Consolas,monospace" font-size="12" letter-spacing="5" fill="#7F789E">OPEN TO TALK</text>
+  <text x="600" y="102" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="url(#ft)">Let's build something small and useful.</text>
+  <rect x="420" y="122" width="360" height="2" fill="url(#fl)">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="600" cy="20" r="2.5" fill="#22D3EE">
+    <animate attributeName="opacity" values="1;0.2;1" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+</svg>
