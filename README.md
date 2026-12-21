@@ -41,7 +41,7 @@ Most of my projects start as a small problem I hit myself. Then they grow into a
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=biswasnirmalya48-lgtm&show_icons=true&include_all_commits=true&count_private=true&bg_color=EFDCB8&title_color=8A2F12&text_color=4A2A1A&icon_color=B8451F&border_color=6E2117&border_radius=0" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=biswasnirmalya48-lgtm&show_icons=true&include_all_commits=true&bg_color=EFDCB8&title_color=8A2F12&text_color=4A2A1A&icon_color=B8451F&border_color=6E2117&border_radius=0" alt="GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=biswasnirmalya48-lgtm&layout=compact&langs_count=8&bg_color=EFDCB8&title_color=8A2F12&text_color=4A2A1A&border_color=6E2117&border_radius=0" alt="Top languages" />
 
 <br/>
