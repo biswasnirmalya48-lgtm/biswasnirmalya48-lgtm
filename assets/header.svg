@@ -10,13 +10,12 @@
     </filter>
   </defs>
 
-  <rect width="2400" height="640" fill="#F4E8D2"/>
 
   <!-- top tag with two breathing dots -->
   <g>
     <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.05s" fill="remove"/>
     <animateTransform attributeName="transform" type="translate" values="0 16;0 0" dur="0.6s" begin="0.05s" fill="remove" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.3 1"/>
-    <g fill="#B8451F">
+    <g fill="#C0562B">
     <path d="M72 0V700H346Q418 700 465.5 670.5Q513 641 536.5 594.5Q560 548 560 497V473Q560 421 536.5 373.0Q513 325 465.5 294.5Q418 264 346 264H204V0ZM204 390H333Q377 390 402.5 414.0Q428 438 428 476V488Q428 526 402.5 550.0Q377 574 333 574H204Z" transform="translate(987.91 178.0) scale(0.028000 -0.028000)"/>
     <path d="M306 -14Q186 -14 117.0 59.5Q48 133 48 272V428Q48 563 117.0 638.5Q186 714 306 714Q426 714 495.0 638.5Q564 563 564 428V272Q564 133 495.0 59.5Q426 -14 306 -14ZM306 106Q378 106 405.0 150.0Q432 194 432 264V436Q432 480 419.0 516.0Q406 552 378.5 573.0Q351 594 306 594Q261 594 233.0 573.0Q205 552 192.5 516.0Q180 480 180 436V264Q180 194 207.0 150.0Q234 106 306 106Z" transform="translate(1015.05 178.0) scale(0.028000 -0.028000)"/>
     <path d="M73 0V700H341Q413 700 462.0 674.0Q511 648 536.0 604.5Q561 561 561 507V483Q561 440 537.5 402.5Q514 365 467 345V327Q502 323 522.5 300.0Q543 277 543 242V0H411V210Q411 234 398.5 249.0Q386 264 357 264H205V0ZM205 390H331Q379 390 404.0 413.0Q429 436 429 476V488Q429 523 404.0 548.5Q379 574 331 574H205Z" transform="translate(1042.18 178.0) scale(0.028000 -0.028000)"/>
@@ -41,7 +40,7 @@
   </g>
 
   <!-- soft depth shadow under the name -->
-  <g fill="#E6D2AC" transform="translate(8 10)">
+  <g fill="#B8451F" opacity="0.26" transform="translate(8 10)">
 <path d="M100 20H180V0H20V20H80V496Q48 540 20 540V560H207L488 227V540H408V560H578V540H508V-10H488L100 471Z" transform="translate(460.00 343.40) scale(0.190012 -0.190012)"/>
 <path d="M240 20H290V0H40V20H90V440H50V460H240ZM249.0 592.5Q249 556 223.5 530.5Q198 505 161.5 505.0Q125 505 99.0 530.5Q73 556 73.0 592.5Q73 629 99.0 655.0Q125 681 161.5 681.0Q198 681 223.5 655.0Q249 629 249.0 592.5Z" transform="translate(573.63 343.40) scale(0.190012 -0.190012)"/>
 <path d="M290 0H40V20H90V440H40V460H240V341Q249 390 272.5 421.0Q296 452 324.5 462.0Q353 472 379.5 472.0Q406 472 430.5 462.5Q455 453 467.0 424.5Q479 396 468.0 367.5Q457 339 429.5 327.0Q402 315 379.0 324.0Q356 333 346.0 348.5Q336 364 332 378Q322 415 305 415Q286 415 263.0 349.5Q240 284 240 211V20H290Z" transform="translate(634.43 343.40) scale(0.190012 -0.190012)"/>
@@ -59,7 +58,7 @@
   </g>
 
   <!-- name: letters rise, then wave -->
-  <g fill="#6E2117">
+  <g fill="#CE5A28">
     <g>
       <animate attributeName="opacity" values="0;1" dur="0.45s" begin="0.0s" fill="remove"/>
       <animateTransform attributeName="transform" type="translate" values="0 52;0 -6;0 0" dur="0.85s" begin="0.0s" fill="remove" calcMode="spline" keyTimes="0;0.65;1" keySplines="0.2 0.75 0.3 1;0.45 0 0.55 1"/>
@@ -177,11 +176,11 @@
   <!-- rule with a rolling ball (1D motion, 4D look) -->
   <g>
     <animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.8s" fill="remove"/>
-    <line x1="860" y1="444" x2="1540" y2="444" stroke="#D9C29A" stroke-width="5" stroke-linecap="round"/>
+    <line x1="860" y1="444" x2="1540" y2="444" stroke="#C0562B" stroke-opacity="0.55" stroke-width="5" stroke-linecap="round"/>
     <g transform="translate(878 427)">
       <g>
         <animateMotion dur="8s" begin="0.9s" repeatCount="indefinite" path="M 0 0 H 644" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
-        <ellipse cx="0" cy="22" rx="19" ry="5" fill="#6E2117" opacity="0.16" filter="url(#soft)"/>
+        <ellipse cx="0" cy="22" rx="19" ry="5" fill="#B8451F" opacity="0.22" filter="url(#soft)"/>
         <circle cx="0" cy="0" r="17" fill="url(#ball)"/>
         <g>
           <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="2.4s" repeatCount="indefinite"/>
@@ -223,7 +222,7 @@
   <g>
     <animate attributeName="opacity" values="0;1" dur="0.6s" begin="1.15s" fill="remove"/>
     <animateTransform attributeName="transform" type="translate" values="0 20;0 0" dur="0.6s" begin="1.15s" fill="remove" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.3 1"/>
-    <g fill="#8A2F12">
+    <g fill="#C0562B">
     <path d="M57 0V78H117V622H57V700H340Q441 700 494.0 648.0Q547 596 547 518V506Q547 449 513.0 410.0Q479 371 429 357V345Q479 332 513.0 291.5Q547 251 547 195V183Q547 104 494.0 52.0Q441 0 340 0ZM201 390H337Q397 390 432.0 421.0Q467 452 467 506V512Q467 563 430.0 592.5Q393 622 334 622H201ZM201 78H334Q393 78 430.0 107.5Q467 137 467 189V195Q467 248 432.0 280.0Q397 312 337 312H201Z" transform="translate(557.15 526.0) scale(0.028000 -0.028000)"/>
     <path d="M306 -14Q278 -14 257.0 7.0Q236 28 236 56Q236 85 257.0 105.5Q278 126 306 126Q335 126 355.5 105.5Q376 85 376 56Q376 28 355.5 7.0Q335 -14 306 -14Z" transform="translate(577.28 526.0) scale(0.028000 -0.028000)"/>
     <path d="M264 0V622H60V700H552V622H348V0Z" transform="translate(597.42 526.0) scale(0.028000 -0.028000)"/>

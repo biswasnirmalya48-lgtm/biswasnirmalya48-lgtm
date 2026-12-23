@@ -28,8 +28,14 @@ I work mostly with **React, TypeScript, Vite and Tailwind**, add **AI** only whe
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=biswasnirmalya48-lgtm&show_icons=true&include_all_commits=true&hide_border=true&bg_color=F4E8D2&title_color=6E2117&text_color=4A2A1A&icon_color=B8451F&border_radius=6" alt="GitHub stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=biswasnirmalya48-lgtm&layout=compact&langs_count=6&hide_border=true&bg_color=F4E8D2&title_color=6E2117&text_color=4A2A1A&border_radius=6" alt="Top languages" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=biswasnirmalya48-lgtm&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=E8C9A8&text_color=CDB8A3&icon_color=E07B4A&border_radius=6" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=biswasnirmalya48-lgtm&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=6E2117&text_color=4A2A1A&icon_color=B8451F&border_radius=6" alt="GitHub stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=biswasnirmalya48-lgtm&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=E8C9A8&text_color=CDB8A3&icon_color=E07B4A&border_radius=6" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=biswasnirmalya48-lgtm&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=6E2117&text_color=4A2A1A&border_radius=6" alt="Top languages" />
+</picture>
 
 </div>
 
