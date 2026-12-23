@@ -39,3 +39,7 @@ I work mostly with **React, TypeScript, Vite and Tailwind**, add **AI** only whe
 <div align="center">
 <a href="mailto:biswasnirmalya48@gmail.com"><img width="100%" src="./assets/footer.svg" alt="Kolkata, India · biswasnirmalya48@gmail.com" /></a>
 </div>
+
+## License
+
+MIT License. Copyright (c) 2026 Nirmalya Biswas. See [LICENSE](LICENSE) for the full text.
