@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./assets/header.svg?v=5" alt="Nirmalya Biswas" />
+<img width="100%" src="./assets/header.svg?v=6" alt="Nirmalya Biswas" />
 
 <p>
   <a href="https://nirmalya-biswas.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
@@ -16,27 +16,12 @@ I work mostly with **React, TypeScript, Vite and Tailwind**, add **AI** only whe
 
 ## Selected work
 
-| Project | What it does | Live |
-| --- | --- | --- |
-| **NutriDoc** | Scan a meal, get a simple nutrition report. | [nutridoc-nu.vercel.app](https://nutridoc-nu.vercel.app) |
-| **Pucho** | Ask a question, get a plain answer. | [pucho-ai.vercel.app](https://pucho-ai.vercel.app) |
-| **Khoroch** | Track daily spending and monthly totals. | [takamati-matitaka.vercel.app](https://takamati-matitaka.vercel.app) |
-| **SendCraft** | Write a clear email in a few clicks. | [send-craft.vercel.app](https://send-craft.vercel.app) |
-| **Abohaoa** | Weather and mood on one small page. | [biswasnirmalya48-lgtm.github.io/Abohaoa](https://biswasnirmalya48-lgtm.github.io/Abohaoa/) |
-
-## Numbers
-
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=biswasnirmalya48-lgtm&show_icons=true&hide_border=true&bg_color=00000000&title_color=E8C9A8&text_color=CDB8A3&icon_color=E07B4A&border_radius=6" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=biswasnirmalya48-lgtm&show_icons=true&hide_border=true&bg_color=00000000&title_color=6E2117&text_color=4A2A1A&icon_color=B8451F&border_radius=6" alt="GitHub stats" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=biswasnirmalya48-lgtm&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=E8C9A8&text_color=CDB8A3&icon_color=E07B4A&border_radius=6" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=biswasnirmalya48-lgtm&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=6E2117&text_color=4A2A1A&border_radius=6" alt="Top languages" />
-</picture>
-
+<a href="https://nutridoc-nu.vercel.app"><img width="100%" src="./assets/work-01.svg" alt="NutriDoc — Scan a meal, get a simple nutrition report." /></a>
+<a href="https://pucho-ai.vercel.app"><img width="100%" src="./assets/work-02.svg" alt="Pucho — Ask a question, get a plain answer." /></a>
+<a href="https://takamati-matitaka.vercel.app"><img width="100%" src="./assets/work-03.svg" alt="Khoroch — Track daily spending and monthly totals." /></a>
+<a href="https://send-craft.vercel.app"><img width="100%" src="./assets/work-04.svg" alt="SendCraft — Write a clear email in a few clicks." /></a>
+<a href="https://biswasnirmalya48-lgtm.github.io/Abohaoa/"><img width="100%" src="./assets/work-05.svg" alt="Abohaoa — Weather and mood on one small page." /></a>
 </div>
 
 ## Contributions
@@ -52,5 +37,5 @@ I work mostly with **React, TypeScript, Vite and Tailwind**, add **AI** only whe
 </div>
 
 <div align="center">
-<sub>Kolkata, India · <a href="mailto:biswasnirmalya48@gmail.com">biswasnirmalya48@gmail.com</a></sub>
+<a href="mailto:biswasnirmalya48@gmail.com"><img width="100%" src="./assets/footer.svg" alt="Kolkata, India · biswasnirmalya48@gmail.com" /></a>
 </div>
