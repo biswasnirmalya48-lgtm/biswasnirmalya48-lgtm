@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./assets/header.svg?v=4" alt="Nirmalya Biswas" />
+<img width="100%" src="./assets/header.svg?v=5" alt="Nirmalya Biswas" />
 
 <p>
   <a href="https://nirmalya-biswas.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
