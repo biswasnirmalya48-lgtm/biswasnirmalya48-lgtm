@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./assets/header.svg?v=3" alt="Nirmalya Biswas" />
+<img width="100%" src="./assets/header.svg?v=4" alt="Nirmalya Biswas" />
 
 <p>
   <a href="https://nirmalya-biswas.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
@@ -35,6 +35,18 @@ I work mostly with **React, TypeScript, Vite and Tailwind**, add **AI** only whe
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=biswasnirmalya48-lgtm&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=E8C9A8&text_color=CDB8A3&icon_color=E07B4A&border_radius=6" />
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=biswasnirmalya48-lgtm&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=6E2117&text_color=4A2A1A&border_radius=6" alt="Top languages" />
+</picture>
+
+</div>
+
+## Contributions
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/biswasnirmalya48-lgtm/biswasnirmalya48-lgtm/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/biswasnirmalya48-lgtm/biswasnirmalya48-lgtm/output/snake.svg" />
+  <img width="100%" alt="Snake eating my contribution cells" src="https://raw.githubusercontent.com/biswasnirmalya48-lgtm/biswasnirmalya48-lgtm/output/snake.svg" />
 </picture>
 
 </div>
