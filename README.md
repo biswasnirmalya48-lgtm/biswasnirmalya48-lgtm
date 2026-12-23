@@ -21,7 +21,7 @@ I work mostly with **React, TypeScript, Vite and Tailwind**, add **AI** only whe
 <a href="https://pucho-ai.vercel.app"><img width="100%" src="./assets/work-02.svg" alt="Pucho — Ask a question, get a plain answer." /></a>
 <a href="https://takamati-matitaka.vercel.app"><img width="100%" src="./assets/work-03.svg" alt="Khoroch — Track daily spending and monthly totals." /></a>
 <a href="https://send-craft.vercel.app"><img width="100%" src="./assets/work-04.svg" alt="SendCraft — Write a clear email in a few clicks." /></a>
-<a href="https://biswasnirmalya48-lgtm.github.io/Abohaoa/"><img width="100%" src="./assets/work-05.svg" alt="Abohaoa — Weather and mood on one small page." /></a>
+<a href="https://abohaoa.vercel.app"><img width="100%" src="./assets/work-05.svg?v=2" alt="Abohaoa — Weather and mood on one small page." /></a>
 </div>
 
 ## Contributions
