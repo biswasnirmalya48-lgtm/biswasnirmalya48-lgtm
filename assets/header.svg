@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Nirmalya Biswas">
+  <style>
+    .mono { font-family: 'Courier New', Courier, monospace; }
+    .display { font-family: 'Arial Black', 'Helvetica Neue', Arial, sans-serif; font-weight: 900; }
+  </style>
+
+  <rect width="1200" height="300" fill="#F4E8D2"/>
+
+  <text x="600" y="92" text-anchor="middle" class="mono" font-size="14" letter-spacing="5" fill="#B8451F">PORTFOLIO / 2026</text>
+
+  <text x="600" y="188" text-anchor="middle" class="display" font-size="80" fill="#6E2117">Nirmalya Biswas</text>
+
+  <line x1="430" y1="218" x2="770" y2="218" stroke="#D9C29A" stroke-width="2.5"/>
+  <circle r="5" fill="#B8451F">
+    <animateMotion dur="6s" repeatCount="indefinite" path="M 430 218 H 770"/>
+  </circle>
+
+  <text x="600" y="256" text-anchor="middle" class="mono" font-size="15" letter-spacing="1.5" fill="#8A2F12">B.TECH CSE (AIML) · IEM KOLKATA · I BUILD SMALL, USEFUL SOFTWARE</text>
+  <rect x="944" y="242" width="9" height="16" fill="#B8451F">
+    <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="1.4s" repeatCount="indefinite"/>
+  </rect>
+</svg>
