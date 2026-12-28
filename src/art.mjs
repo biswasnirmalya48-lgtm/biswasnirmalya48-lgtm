@@ -65,7 +65,27 @@ const skyGroup = (name, fillUrl, extra) => `
         ${extra}
       </g>`;
 
-export function sceneArt(p = 's') {
+const sunRays = (cx, cy, color) => {
+  const rays = Array.from({ length: 12 }, (_, i) => {
+    const a = (i * Math.PI) / 6;
+    return `<line x1="${n(cx + Math.cos(a) * 54)}" y1="${n(cy + Math.sin(a) * 54)}" x2="${n(cx + Math.cos(a) * 70)}" y2="${n(cy + Math.sin(a) * 70)}"/>`;
+  }).join('');
+  return `<g class="sun-rays" style="transform-origin:${cx}px ${cy}px" stroke="${color}" stroke-width="4.5" stroke-linecap="round" opacity=".7">${rays}</g>`;
+};
+
+const birds = (items) => items
+  .map(([cls, stroke]) => `<g class="bird ${cls}"><g class="bird-wings"><path d="M-17 0 Q-8 -9 0 0 Q8 -9 17 0" fill="none" stroke="${stroke}" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g></g>`)
+  .join('');
+
+const shootingStar = (x, y, dur, delay) => `
+          <g transform="translate(${x} ${y})">
+            <g class="shooting" style="animation-duration:${dur}s;animation-delay:${delay}s">
+              <path d="M0 0 L48 -22" stroke="#F8E8C8" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+              <circle cx="0" cy="0" r="3.4" fill="#FFF4DA"/>
+            </g>
+          </g>`;
+
+export function sceneArt(p = 's', { cycle = false } = {}) {
   const buildings = buildingRects
     .map(([x, y, w, h]) => {
       let extra = '';
@@ -93,8 +113,9 @@ export function sceneArt(p = 's') {
       <circle cx="866" cy="180" r="2.4" fill="#F2E5D3"/>
     </g>`;
 
+  const rootAttrs = cycle ? 'class="scene-art studio hero-cycle"' : 'class="scene-art studio" data-time="night"';
   return `
-  <g class="scene-art studio" data-time="night" data-lamp="on">
+  <g ${rootAttrs} data-lamp="on">
     <defs>
       <clipPath id="${p}sky-clip"><rect x="90" y="122" width="600" height="486" rx="16"/></clipPath>
       <clipPath id="${p}screen-clip"><rect x="912" y="362" width="436" height="268" rx="14"/></clipPath>
@@ -107,6 +128,9 @@ export function sceneArt(p = 's') {
       </linearGradient>
       <linearGradient id="${p}sky-day" x1="0" y1="0" x2="0" y2="1">
         <stop offset="0" stop-color="#4E9EC7"/><stop offset="0.62" stop-color="#91C9E0"/><stop offset="1" stop-color="#CBE5EC"/>
+      </linearGradient>
+      <linearGradient id="${p}sky-afternoon" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#3E7FAF"/><stop offset="0.52" stop-color="#8AB6C7"/><stop offset="1" stop-color="#F3D2A2"/>
       </linearGradient>
       <linearGradient id="${p}sky-dusk" x1="0" y1="0" x2="0" y2="1">
         <stop offset="0" stop-color="#262856"/><stop offset="0.5" stop-color="#8E4873"/><stop offset="1" stop-color="#F19B63"/>
@@ -165,7 +189,8 @@ export function sceneArt(p = 's') {
           ${starDots.map(starDot).join('')}
           ${twinkles.map(twinkleStar).join('')}
           ${cloud(206, 246, 0.8, '#7B8EA6', 0.28, 48, -8)}
-          ${cloud(432, 322, 0.6, '#7B8EA6', 0.2, 38, -21)}`
+          ${cloud(432, 322, 0.6, '#7B8EA6', 0.2, 38, -21)}
+          ${cycle ? shootingStar(606, 168, 4.2, 0.4) + shootingStar(470, 250, 4.9, 2.6) : ''}`
         )}
         ${skyGroup(
           'dawn',
@@ -174,7 +199,8 @@ export function sceneArt(p = 's') {
           <circle class="sun-halo" cx="548" cy="500" r="86" fill="#FFD9A6" opacity=".22"/>
           <circle cx="548" cy="500" r="44" fill="#FFE4BA"/>
           ${cloud(204, 262, 0.9, '#F8C7B2', 0.72, 50, -10)}
-          ${cloud(486, 196, 0.64, '#FAD6C4', 0.58, 42, -24)}`
+          ${cloud(486, 196, 0.64, '#FAD6C4', 0.58, 42, -24)}
+          ${cycle ? birds([['b1', '#5C3B54'], ['b2', '#6E4A5E']]) : ''}`
         )}
         ${skyGroup(
           'day',
@@ -184,7 +210,20 @@ export function sceneArt(p = 's') {
           <circle cx="560" cy="200" r="38" fill="#FFE9B5"/>
           ${cloud(180, 258, 0.95, '#FFFFFF', 0.9, 46, -4)}
           ${cloud(474, 210, 0.7, '#FFFFFF', 0.86, 36, -18)}
-          ${cloud(598, 326, 0.52, '#FFFFFF', 0.72, 54, -30)}`
+          ${cloud(598, 326, 0.52, '#FFFFFF', 0.72, 54, -30)}
+          ${cycle ? sunRays(560, 200, '#FFF6D8') + birds([['b1', '#274A60'], ['b2', '#31586E'], ['b3', '#274A60']]) : ''}`
+        )}
+        ${skyGroup(
+          'afternoon',
+          `${p}sky-afternoon`,
+          `
+          ${cycle ? sunRays(530, 380, '#FFF1D0') : ''}
+          <circle class="sun-halo" cx="530" cy="380" r="86" fill="#FFE2AA" opacity=".28"/>
+          <circle cx="530" cy="380" r="44" fill="#FFE6B8"/>
+          ${cloud(186, 238, 1.0, '#FFF2E0', 0.85, 50, -6)}
+          ${cloud(438, 272, 0.78, '#FFF1DD', 0.78, 39, -20)}
+          ${cloud(590, 206, 0.55, '#FFF6EA', 0.65, 56, -31)}
+          ${cycle ? birds([['b1', '#544859'], ['b3', '#5E5062']]) : ''}`
         )}
         ${skyGroup(
           'dusk',
@@ -194,6 +233,7 @@ export function sceneArt(p = 's') {
           <circle cx="532" cy="492" r="48" fill="#FFD18B"/>
           ${cloud(228, 272, 0.88, '#DE9AA0', 0.55, 48, -12)}
           ${cloud(500, 192, 0.68, '#E9AEA8', 0.48, 40, -26)}
+          ${cycle ? birds([['b1', '#33264B'], ['b2', '#46345F']]) : ''}
           <circle class="twinkle" cx="150" cy="176" r="2.4" fill="#F6E3BE" style="animation-duration:3.6s;animation-delay:-1.4s"/>
           <circle class="twinkle" cx="340" cy="200" r="2" fill="#F6E3BE" style="animation-duration:4.2s;animation-delay:-0.6s"/>`
         )}
@@ -279,6 +319,9 @@ export function sceneArt(p = 's') {
         <path d="M0 7 C-9 -2 -17 6 0 18 C17 6 9 -2 0 7 Z" fill="#E87852"/>
       </g>
     </g>
+
+    ${cycle ? `<!-- warm afternoon sunbeam on the wall, bench and floor -->
+    <path class="sun-patch" d="M452 128 L706 128 L1066 912 L676 912 Z" fill="#FFE3A8"/>` : ''}
 
     <!-- WALL CLOCK -->
     ${clock}
@@ -413,6 +456,7 @@ export function sceneArt(p = 's') {
           <text data-screen="title" x="944" y="507" class="sans" font-size="52" font-weight="700" letter-spacing="-1.5" fill="#F6EEE3">hello.</text>
           <text data-screen="line1" x="948" y="551" class="sans" font-size="23" fill="#CBB8A4">I turn small problems into</text>
           <text data-screen="line2" x="948" y="582" class="sans" font-size="23" fill="#CBB8A4">useful software.</text>
+          ${cycle ? '<rect class="screen-cursor-blink" x="1130" y="566" width="9" height="19" rx="2" fill="#EF8552"/>' : ''}
           <rect x="948" y="606" width="44" height="5" rx="2.5" fill="#D96532"/>
           <rect x="1000" y="606" width="16" height="5" rx="2.5" fill="#F6EEE3" opacity=".22"/>
           <rect x="1024" y="606" width="16" height="5" rx="2.5" fill="#F6EEE3" opacity=".12"/>
@@ -459,14 +503,31 @@ export function sceneArt(p = 's') {
       </g>
     </g>
 
+    ${cycle ? `<!-- drifting dust in the light + sleepy zzz -->
+    <g class="motes" aria-hidden="true">
+      <circle class="mote" cx="1336" cy="648" r="3.2" fill="#FFE2B0" style="animation-duration:9s;animation-delay:-1s"/>
+      <circle class="mote" cx="1410" cy="608" r="2.6" fill="#FFE2B0" style="animation-duration:11s;animation-delay:-5s"/>
+      <circle class="mote" cx="1462" cy="672" r="3" fill="#FFD9A0" style="animation-duration:8s;animation-delay:-6.5s"/>
+      <circle class="mote" cx="1290" cy="690" r="2.4" fill="#FFE2B0" style="animation-duration:10s;animation-delay:-3.2s"/>
+      <circle class="mote" cx="580" cy="560" r="2.8" fill="#FFE6B8" style="animation-duration:10.5s;animation-delay:-2.4s"/>
+      <circle class="mote" cx="620" cy="690" r="2.4" fill="#FFE6B8" style="animation-duration:9.5s;animation-delay:-7.1s"/>
+    </g>
+    <g class="zzz" aria-hidden="true">
+      <text class="z z1 sans" x="646" y="694" font-size="27" font-weight="700" fill="#F4E5D1">z</text>
+      <text class="z z2 sans" x="668" y="662" font-size="34" font-weight="700" fill="#F4E5D1">z</text>
+      <text class="z z3 sans" x="692" y="624" font-size="42" font-weight="700" fill="#F4E5D1">z</text>
+    </g>` : ''}
+
     <rect width="1600" height="1040" fill="url(#${p}vignette)" pointer-events="none"/>
   </g>`;
 }
 
 // 3840 x 1680 README banner. The same studio scene sits in a rounded panel on the right.
-export function heroSvg(sceneCss = '') {
+// In the hero the scene runs its own 40s loop (morning -> noon -> afternoon -> evening -> night)
+// and an outlined cream cat wakes, leaves the cushion, climbs the name and leaps back home.
+export function heroSvg(sceneCss = '', heroCss = '') {
   const p = 'h-';
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="1680" viewBox="0 0 3840 1680" role="img" aria-label="Nirmalya Biswas — small tools, warm ideas. A quiet studio at night with a desk, monitor, lamp, plants and a sleeping cat. Open the interactive studio.">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="1680" viewBox="0 0 3840 1680" role="img" aria-label="Nirmalya Biswas — small tools, warm ideas. A studio panel cycles by itself from morning to noon, afternoon, evening and night while a cream cat climbs the name and leaps back to its cushion. Open the interactive studio.">
   <title>Nirmalya Biswas — Studio 48</title>
   <defs>
     <radialGradient id="hero-glow" cx="76%" cy="42%" r="72%">
@@ -485,19 +546,20 @@ export function heroSvg(sceneCss = '') {
 
   <style>
 ${sceneCss}
-${HERO_CSS}
+${heroCss}
   </style>
 
   <rect width="3840" height="1680" rx="64" fill="#17120F"/>
   <rect width="3840" height="1680" rx="64" fill="url(#hero-glow)"/>
+  <rect class="hero-cycle-wash" width="3840" height="1680" rx="64" fill="#FF9D5C"/>
   <rect width="3840" height="1680" rx="64" fill="url(#hero-dots)"/>
   <rect x="34" y="34" width="3772" height="1612" rx="46" fill="none" stroke="#F6EEE3" stroke-width="2.5" opacity=".11"/>
 
   <!-- left: identity -->
   <g class="hero-in hero-eyebrow">
-    <circle class="hero-ping" cx="196" cy="318" r="26" fill="none" stroke="#E2713C" stroke-width="2.5" opacity=".4"/>
-    <circle cx="196" cy="318" r="12" fill="#E2713C"/>
-    <text x="228" y="331" class="sans hero-eyebrow-text">STUDIO 48 · KOLKATA, INDIA</text>
+    <circle class="hero-ping" cx="196" cy="233" r="26" fill="none" stroke="#E2713C" stroke-width="2.5" opacity=".4"/>
+    <circle cx="196" cy="233" r="12" fill="#E2713C"/>
+    <text x="228" y="246" class="sans hero-eyebrow-text">STUDIO 48 · KOLKATA, INDIA</text>
   </g>
 
   <g class="hero-in hero-name">
@@ -524,7 +586,7 @@ ${HERO_CSS}
   <!-- right: the studio scene -->
   <g clip-path="url(#hero-panel-clip)">
     <g transform="translate(1690 214) scale(1.22125)">
-      ${sceneArt(p)}
+      ${sceneArt(p, { cycle: true })}
     </g>
   </g>
   <rect x="1690" y="214" width="1954" height="1270" rx="56" fill="none" stroke="#F6EEE3" stroke-width="3" opacity=".14"/>
@@ -541,6 +603,54 @@ ${HERO_CSS}
   <g transform="translate(1598 1290)">
     <g class="hero-sparkle sp-b">
       <path d="M0 -14 Q1.5 -1.5 14 0 Q1.5 1.5 0 14 Q-1.5 1.5 -14 0 Q-1.5 -1.5 0 -14 Z" fill="#E67640"/>
+    </g>
+  </g>
+
+  <!-- ambient specks in the dark margin -->
+  <g aria-hidden="true">
+    <g transform="translate(1518 246)"><g class="hero-sparkle sp-c"><path d="M0 -13 Q1.5 -1.5 13 0 Q1.5 1.5 0 13 Q-1.5 1.5 -13 0 Q-1.5 -1.5 0 -13 Z" fill="#E8B56A"/></g></g>
+    <circle class="hero-dot" cx="95" cy="1095" r="5" fill="#E8B56A" style="animation-delay:-1.4s"/>
+    <circle class="hero-dot" cx="1460" cy="1518" r="6" fill="#E67640" style="animation-delay:-2.6s"/>
+    <circle class="hero-dot" cx="1560" cy="610" r="4" fill="#F7EFE4" style="animation-delay:-.8s"/>
+    <circle class="hero-dot" cx="74" cy="268" r="4" fill="#E8B56A" style="animation-delay:-3.4s"/>
+    <g transform="translate(1600 1090)"><g class="hero-mote" style="animation-delay:-2s"><path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10 Z" fill="#E8B56A"/></g></g>
+    <g transform="translate(1270 1546)"><g class="hero-mote" style="animation-delay:-4.4s;animation-duration:8s"><path d="M0 -9 Q1 -1 9 0 Q1 1 0 9 Q-1 1 -9 0 Q-1 -1 0 -9 Z" fill="#E67640"/></g></g>
+  </g>
+
+  <!-- the name climber: sits on the cushion, wakes, climbs the right side of the name, walks across the tops of the letters, leaps home -->
+  <g class="name-cat" aria-hidden="true">
+    <g transform="translate(2419 1157)">
+      <g transform="scale(1.15)">
+        <ellipse cx="0" cy="4" rx="46" ry="8" fill="#000000" opacity=".28"/>
+        <g class="name-cat-bob">
+          <g class="name-cat-tail">
+            <path d="M44 -56 C 82 -62 98 -94 78 -116" fill="none" stroke="#2B1D16" stroke-width="20" stroke-linecap="round"/>
+            <path d="M44 -56 C 82 -62 98 -94 78 -116" fill="none" stroke="#E8D6C0" stroke-width="14.5" stroke-linecap="round"/>
+          </g>
+          <g transform="translate(34 -28)"><g class="name-cat-leg l1"><rect x="-6.5" y="0" width="13" height="30" rx="6.5" fill="#F0E3D1" stroke="#2B1D16" stroke-width="2.4"/></g></g>
+          <g transform="translate(-27 -28)"><g class="name-cat-leg l2"><rect x="-6.5" y="0" width="13" height="30" rx="6.5" fill="#F0E3D1" stroke="#2B1D16" stroke-width="2.4"/></g></g>
+          <g transform="translate(22 -28)"><g class="name-cat-leg l3"><rect x="-6.5" y="0" width="13" height="30" rx="6.5" fill="#E8D6C0" stroke="#2B1D16" stroke-width="2.4"/></g></g>
+          <g transform="translate(-40 -28)"><g class="name-cat-leg l4"><rect x="-6.5" y="0" width="13" height="30" rx="6.5" fill="#E8D6C0" stroke="#2B1D16" stroke-width="2.4"/></g></g>
+          <ellipse cx="0" cy="-49" rx="57" ry="29" fill="#EADAC5" stroke="#2B1D16" stroke-width="3"/>
+          <ellipse cx="-4" cy="-40" rx="37" ry="14" fill="#F4E8D8" opacity=".65"/>
+          <path d="M15 -74 Q20 -64 17 -54 M28 -73 Q33 -62 30 -51 M41 -69 Q45 -60 43 -49" fill="none" stroke="#D6BC9D" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+          <g transform="translate(-57 -62)">
+            <path d="M-20 -10 L-28 -40 L-5 -26 Z" fill="#F0E3D1" stroke="#2B1D16" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M-19 -17 L-23 -32 L-10 -25 Z" fill="#D9886A"/>
+            <path d="M5 -27 L20 -41 L21 -10 Z" fill="#F0E3D1" stroke="#2B1D16" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M9 -28 L17 -35 L17 -20 Z" fill="#D9886A"/>
+            <circle cx="0" cy="0" r="25" fill="#F0E3D1" stroke="#2B1D16" stroke-width="3"/>
+            <path d="M6 -24 Q21 -21 23 -4 Q13 -8 6 -24 Z" fill="#D99668" opacity=".85"/>
+            <ellipse cx="-9" cy="-3" rx="3.2" ry="4.4" fill="#2B1D16"/>
+            <ellipse cx="8" cy="-3" rx="3.2" ry="4.4" fill="#2B1D16"/>
+            <circle cx="-8" cy="-4.5" r="1" fill="#FFF7EA"/>
+            <circle cx="9" cy="-4.5" r="1" fill="#FFF7EA"/>
+            <path d="M-3 7 L2 7 L0 10 Z" fill="#C57B62"/>
+            <path d="M-1 10 Q-5 15 -11 14 M-1 10 Q3 15 9 14" fill="none" stroke="#6E5040" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M-10 8 L-36 4 M-10 11 L-38 11 M-9 14 L-34 19 M12 8 L32 6 M12 12 L32 14" stroke="#F6EBDD" stroke-width="1.8" stroke-linecap="round" opacity=".55"/>
+          </g>
+        </g>
+      </g>
     </g>
   </g>
 </svg>`;
@@ -566,29 +676,3 @@ export function footerSvg() {
 </svg>`;
 }
 
-const HERO_CSS = `
-    .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
-    .serif { font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif; font-style: italic; }
-    .mono { font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; }
-    text { font-kerning: normal; }
-
-    .hero-eyebrow-text { font-size: 38px; font-weight: 650; letter-spacing: 7.5px; fill: #D5B08C; }
-    .hero-tagline { font-size: 68px; font-weight: 500; letter-spacing: -1.6px; fill: #EADBC9; }
-    .hero-meta { font-size: 30px; font-weight: 600; letter-spacing: 5px; fill: #9C8572; }
-    .hero-cta-text { font-size: 44px; font-weight: 650; letter-spacing: -0.6px; fill: #1B1411; }
-    .hero-cta-note { font-size: 33px; font-weight: 500; fill: #9C8572; }
-    .hero-footnote { font-size: 25px; font-weight: 600; letter-spacing: 5.5px; fill: #756252; }
-
-    .hero-in { animation: heroIn 1s cubic-bezier(.2,.7,.2,1) both; }
-    .hero-eyebrow { animation-delay: .1s; }
-    .hero-name { animation-delay: .25s; }
-    .hero-lines { animation-delay: .5s; }
-    .hero-cta { animation-delay: .72s; }
-    .hero-ping { transform-box: fill-box; transform-origin: center; animation: heroPing 3.6s ease-out infinite; }
-    .hero-sparkle { transform-box: fill-box; transform-origin: center; animation: sparkle 5.5s ease-in-out infinite; }
-    .hero-sparkle.sp-b { animation-delay: -2.4s; animation-duration: 6.8s; }
-
-    @keyframes heroIn { from { transform: translateY(24px); } to { transform: translateY(0); } }
-    @keyframes heroPing { 0% { transform: scale(.55); opacity: .7; } 75%, 100% { transform: scale(1.35); opacity: 0; } }
-    @keyframes sparkle { 0%, 100% { opacity: .35; transform: scale(.82) rotate(0deg); } 50% { opacity: 1; transform: scale(1.06) rotate(45deg); } }
-`;

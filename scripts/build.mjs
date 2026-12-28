@@ -16,6 +16,7 @@ const write = async (rel, data) => {
 };
 
 const sceneCss = await read('src/scene.css');
+const heroCss = await read('src/hero.css');
 const studioCss = await read('src/studio.css');
 const studioJs = await read('src/studio.js');
 
@@ -247,7 +248,7 @@ const html = `<!doctype html>
 `;
 
 /* ---------- write outputs ---------- */
-await write('assets/hero.svg', heroSvg(sceneCss));
+await write('assets/hero.svg', heroSvg(sceneCss, heroCss));
 await write('assets/footer.svg', footerSvg());
 await write('docs/index.html', html);
 await write('docs/studio.css', `${sceneCss}\n${studioCss}`);

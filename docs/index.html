@@ -61,6 +61,9 @@
       <linearGradient id="sky-day" x1="0" y1="0" x2="0" y2="1">
         <stop offset="0" stop-color="#4E9EC7"/><stop offset="0.62" stop-color="#91C9E0"/><stop offset="1" stop-color="#CBE5EC"/>
       </linearGradient>
+      <linearGradient id="sky-afternoon" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#3E7FAF"/><stop offset="0.52" stop-color="#8AB6C7"/><stop offset="1" stop-color="#F3D2A2"/>
+      </linearGradient>
       <linearGradient id="sky-dusk" x1="0" y1="0" x2="0" y2="1">
         <stop offset="0" stop-color="#262856"/><stop offset="0.5" stop-color="#8E4873"/><stop offset="1" stop-color="#F19B63"/>
       </linearGradient>
@@ -132,6 +135,7 @@
             <path d="M-48 10 C-48 -2 -36 -10 -24 -7 C-18 -22 4 -26 15 -12 C30 -16 43 -7 43 3 C52 3 56 8 56 10 Z" fill="#7B8EA6" opacity="0.2"/>
           </g>
         </g>
+          
       </g>
         
       <g class="sky sky-dawn">
@@ -151,6 +155,7 @@
             <path d="M-48 10 C-48 -2 -36 -10 -24 -7 C-18 -22 4 -26 15 -12 C30 -16 43 -7 43 3 C52 3 56 8 56 10 Z" fill="#FAD6C4" opacity="0.58"/>
           </g>
         </g>
+          
       </g>
         
       <g class="sky sky-day">
@@ -176,6 +181,34 @@
             <path d="M-48 10 C-48 -2 -36 -10 -24 -7 C-18 -22 4 -26 15 -12 C30 -16 43 -7 43 3 C52 3 56 8 56 10 Z" fill="#FFFFFF" opacity="0.72"/>
           </g>
         </g>
+          
+      </g>
+        
+      <g class="sky sky-afternoon">
+        <rect x="90" y="122" width="600" height="486" fill="url(#sky-afternoon)"/>
+        
+          
+          <circle class="sun-halo" cx="530" cy="380" r="86" fill="#FFE2AA" opacity=".28"/>
+          <circle cx="530" cy="380" r="44" fill="#FFE6B8"/>
+          
+        <g transform="translate(186 238) scale(1)">
+          <g class="cloud " style="animation-duration:50s;animation-delay:-6s">
+            <path d="M-48 10 C-48 -2 -36 -10 -24 -7 C-18 -22 4 -26 15 -12 C30 -16 43 -7 43 3 C52 3 56 8 56 10 Z" fill="#FFF2E0" opacity="0.85"/>
+          </g>
+        </g>
+          
+        <g transform="translate(438 272) scale(0.78)">
+          <g class="cloud " style="animation-duration:39s;animation-delay:-20s">
+            <path d="M-48 10 C-48 -2 -36 -10 -24 -7 C-18 -22 4 -26 15 -12 C30 -16 43 -7 43 3 C52 3 56 8 56 10 Z" fill="#FFF1DD" opacity="0.78"/>
+          </g>
+        </g>
+          
+        <g transform="translate(590 206) scale(0.55)">
+          <g class="cloud " style="animation-duration:56s;animation-delay:-31s">
+            <path d="M-48 10 C-48 -2 -36 -10 -24 -7 C-18 -22 4 -26 15 -12 C30 -16 43 -7 43 3 C52 3 56 8 56 10 Z" fill="#FFF6EA" opacity="0.65"/>
+          </g>
+        </g>
+          
       </g>
         
       <g class="sky sky-dusk">
@@ -195,6 +228,7 @@
             <path d="M-48 10 C-48 -2 -36 -10 -24 -7 C-18 -22 4 -26 15 -12 C30 -16 43 -7 43 3 C52 3 56 8 56 10 Z" fill="#E9AEA8" opacity="0.48"/>
           </g>
         </g>
+          
           <circle class="twinkle" cx="150" cy="176" r="2.4" fill="#F6E3BE" style="animation-duration:3.6s;animation-delay:-1.4s"/>
           <circle class="twinkle" cx="340" cy="200" r="2" fill="#F6E3BE" style="animation-duration:4.2s;animation-delay:-0.6s"/>
       </g>
@@ -280,6 +314,8 @@
         <path d="M0 7 C-9 -2 -17 6 0 18 C17 6 9 -2 0 7 Z" fill="#E87852"/>
       </g>
     </g>
+
+    
 
     <!-- WALL CLOCK -->
     
@@ -425,6 +461,7 @@
           <text data-screen="title" x="944" y="507" class="sans" font-size="52" font-weight="700" letter-spacing="-1.5" fill="#F6EEE3">hello.</text>
           <text data-screen="line1" x="948" y="551" class="sans" font-size="23" fill="#CBB8A4">I turn small problems into</text>
           <text data-screen="line2" x="948" y="582" class="sans" font-size="23" fill="#CBB8A4">useful software.</text>
+          
           <rect x="948" y="606" width="44" height="5" rx="2.5" fill="#D96532"/>
           <rect x="1000" y="606" width="16" height="5" rx="2.5" fill="#F6EEE3" opacity=".22"/>
           <rect x="1024" y="606" width="16" height="5" rx="2.5" fill="#F6EEE3" opacity=".12"/>
@@ -470,6 +507,8 @@
         <circle class="bulb" cx="1424" cy="438" r="12" fill="#FFE2A4"/>
       </g>
     </g>
+
+    
 
     <rect width="1600" height="1040" fill="url(#vignette)" pointer-events="none"/>
   </g>
