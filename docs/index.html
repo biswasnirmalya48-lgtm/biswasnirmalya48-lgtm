@@ -1,0 +1,715 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nirmalya Biswas — Small tools. Warm ideas.</title>
+  <meta name="description" content="Nirmalya Biswas builds calm, useful software. Step into Studio 48 — a quiet room you can click through — and see selected work in React, TypeScript and AI.">
+  <meta name="theme-color" content="#F4EFE7">
+  <meta property="og:title" content="Nirmalya Biswas — Small tools. Warm ideas.">
+  <meta property="og:description" content="Step into Studio 48: a quiet, interactive room and selected work by Nirmalya Biswas.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2218%22%20fill%3D%22%2317120F%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2244%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5ECDF%22%3EN%3C%2Ftext%3E%3Ccircle%20cx%3D%2249%22%20cy%3D%2216%22%20r%3D%225%22%20fill%3D%22%23E9AE62%22%2F%3E%3C%2Fsvg%3E">
+  <link rel="stylesheet" href="./studio.css">
+</head>
+<body>
+  <a class="skip" href="#work">Skip to selected work</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-in">
+      <a class="brand" href="#top" aria-label="Nirmalya Biswas — home">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        <span class="brand-name">Nirmalya Biswas</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#studio">The studio</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a class="nav-out" href="https://nirmalya-biswas.vercel.app" target="_blank" rel="noreferrer">Portfolio <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow reveal"><span class="status-dot" aria-hidden="true"></span>Kolkata, India <span class="sep">·</span> <span id="ist-clock">--:--</span> IST</p>
+        <h1 id="hero-title" class="reveal" style="--i:1"><span class="h1-top">Small tools.</span><span class="serif">Warm ideas.</span></h1>
+        <p class="lede reveal" style="--i:2">I'm <strong>Nirmalya Biswas</strong> — a B.Tech CSE (AIML) student at IEM Kolkata. I turn small problems into finished apps, with care in every detail.</p>
+        <div class="hero-actions reveal" style="--i:3">
+          <a class="btn btn-ink" href="#work">See selected work <span class="btn-arrow" aria-hidden="true">↓</span></a>
+          <a class="btn btn-line" href="https://nirmalya-biswas.vercel.app" target="_blank" rel="noreferrer">Portfolio <span class="btn-arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div class="stage-col reveal" style="--i:2">
+        <div class="stage" id="studio">
+          <div class="stage-scene" id="stageScene">
+            <svg class="scene-svg" viewBox="0 0 1600 1040" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A quiet studio at night: a window over the city, a desk with a monitor, lamp, mug and plant, a wall clock, a shelf of books and a sleeping cat.">
+              
+  <g class="scene-art studio" data-time="night" data-lamp="on">
+    <defs>
+      <clipPath id="sky-clip"><rect x="90" y="122" width="600" height="486" rx="16"/></clipPath>
+      <clipPath id="screen-clip"><rect x="912" y="362" width="436" height="268" rx="14"/></clipPath>
+
+      <linearGradient id="sky-night" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#07131F"/><stop offset="0.56" stop-color="#10283D"/><stop offset="1" stop-color="#24465B"/>
+      </linearGradient>
+      <linearGradient id="sky-dawn" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#5D4D73"/><stop offset="0.5" stop-color="#D27C73"/><stop offset="1" stop-color="#F6BE8A"/>
+      </linearGradient>
+      <linearGradient id="sky-day" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#4E9EC7"/><stop offset="0.62" stop-color="#91C9E0"/><stop offset="1" stop-color="#CBE5EC"/>
+      </linearGradient>
+      <linearGradient id="sky-dusk" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#262856"/><stop offset="0.5" stop-color="#8E4873"/><stop offset="1" stop-color="#F19B63"/>
+      </linearGradient>
+
+      <radialGradient id="lamp-ambient" cx="50%" cy="50%" r="50%">
+        <stop offset="0" stop-color="#F4B45C" stop-opacity="0.3"/><stop offset="0.55" stop-color="#F0A24A" stop-opacity="0.1"/><stop offset="1" stop-color="#F0A24A" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="lamp-cone" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#F8C26B" stop-opacity="0.5"/><stop offset="1" stop-color="#F5B15A" stop-opacity="0.03"/>
+      </linearGradient>
+      <radialGradient id="desk-pool" cx="50%" cy="50%" r="50%">
+        <stop offset="0" stop-color="#FFD48E" stop-opacity="0.5"/><stop offset="1" stop-color="#FFD48E" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="screen-bloom" cx="50%" cy="50%" r="50%">
+        <stop offset="0" stop-color="#F08B4F" stop-opacity="0.26"/><stop offset="1" stop-color="#F08B4F" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="vignette" cx="50%" cy="46%" r="74%">
+        <stop offset="0.58" stop-color="#060403" stop-opacity="0"/><stop offset="1" stop-color="#060403" stop-opacity="0.44"/>
+      </radialGradient>
+
+      <pattern id="city-win" width="16" height="20" patternUnits="userSpaceOnUse">
+        <rect x="3" y="4" width="5" height="7" rx="1" fill="#F5C16B"/>
+      </pattern>
+    </defs>
+
+    <!-- ROOM -->
+    <rect class="room-base" width="1600" height="1040" fill="#1C1612"/>
+    <g stroke="#F6E9D8" stroke-width="2" opacity="0.035">
+      <line x1="120" y1="52" x2="120" y2="918"/><line x1="320" y1="52" x2="320" y2="918"/>
+      <line x1="520" y1="52" x2="520" y2="918"/><line x1="720" y1="52" x2="720" y2="918"/>
+      <line x1="920" y1="52" x2="920" y2="918"/><line x1="1120" y1="52" x2="1120" y2="918"/>
+      <line x1="1320" y1="52" x2="1320" y2="918"/><line x1="1520" y1="52" x2="1520" y2="918"/>
+    </g>
+    <g class="lamp-glow">
+      <ellipse cx="1402" cy="430" rx="530" ry="440" fill="url(#lamp-ambient)"/>
+    </g>
+    <rect class="baseboard" x="0" y="918" width="1600" height="16" fill="#2A201A"/>
+    <rect class="floor" x="0" y="932" width="1600" height="108" fill="#110D0A"/>
+    <ellipse class="rug" cx="1090" cy="994" rx="500" ry="38" fill="#30211A"/>
+    <ellipse cx="1090" cy="994" rx="430" ry="27" fill="none" stroke="#C85624" stroke-width="2" opacity=".22"/>
+
+    <!-- WINDOW -->
+    <g class="window">
+      <rect x="64" y="96" width="652" height="544" rx="34" fill="#2C211A" stroke="#513C2E" stroke-width="4"/>
+      <g clip-path="url(#sky-clip)">
+        
+      <g class="sky sky-night">
+        <rect x="90" y="122" width="600" height="486" fill="url(#sky-night)"/>
+        
+          <circle class="moon-halo" cx="574" cy="214" r="84" fill="#F6D9A5" opacity=".1"/>
+          <circle cx="574" cy="214" r="44" fill="#F8E8C8"/>
+          <circle cx="560" cy="200" r="8" fill="#E8D3AC" opacity=".7"/>
+          <circle cx="588" cy="228" r="5" fill="#E8D3AC" opacity=".6"/>
+          <circle cx="556" cy="226" r="3" fill="#E8D3AC" opacity=".5"/>
+          <circle class="twinkle" cx="128" cy="168" r="3" fill="#F6E3BE" style="animation-duration:3.4s;animation-delay:0s"/><circle class="twinkle" cx="196" cy="232" r="2.2" fill="#F6E3BE" style="animation-duration:2.8s;animation-delay:-1.2s"/><circle class="twinkle" cx="262" cy="156" r="2.8" fill="#F6E3BE" style="animation-duration:4.1s;animation-delay:-2.1s"/><circle class="twinkle" cx="320" cy="208" r="2" fill="#F6E3BE" style="animation-duration:3.1s;animation-delay:-0.6s"/><circle class="twinkle" cx="452" cy="170" r="2.5" fill="#F6E3BE" style="animation-duration:3.8s;animation-delay:-2.8s"/><circle class="twinkle" cx="494" cy="272" r="2" fill="#F6E3BE" style="animation-duration:2.6s;animation-delay:-1.7s"/><circle class="twinkle" cx="626" cy="302" r="2.4" fill="#F6E3BE" style="animation-duration:4.4s;animation-delay:-0.3s"/><circle class="twinkle" cx="154" cy="302" r="1.8" fill="#F6E3BE" style="animation-duration:3.3s;animation-delay:-2.4s"/><circle class="twinkle" cx="356" cy="290" r="1.8" fill="#F6E3BE" style="animation-duration:3.7s;animation-delay:-1.1s"/><circle class="twinkle" cx="648" cy="166" r="2" fill="#F6E3BE" style="animation-duration:2.9s;animation-delay:-2s"/>
+          
+        <path class="sigma" d="M146 186 Q147.5 194.5 156 196 Q147.5 197.5 146 206 Q144.5 197.5 136 196 Q144.5 194.5 146 186 Z" fill="#F4D8A5" style="animation-duration:2.4s;animation-delay:0s"/>
+        <path class="sigma" d="M332 160 Q333.5 166.5 340 168 Q333.5 169.5 332 176 Q330.5 169.5 324 168 Q330.5 166.5 332 160 Z" fill="#F4D8A5" style="animation-duration:3.1s;animation-delay:-1.5s"/>
+        <path class="sigma" d="M650 231 Q651.5 238.5 659 240 Q651.5 241.5 650 249 Q648.5 241.5 641 240 Q648.5 238.5 650 231 Z" fill="#F4D8A5" style="animation-duration:2.7s;animation-delay:-0.8s"/>
+          
+        <g transform="translate(206 246) scale(0.8)">
+          <g class="cloud " style="animation-duration:48s;animation-delay:-8s">
+            <path d="M-48 10 C-48 -2 -36 -10 -24 -7 C-18 -22 4 -26 15 -12 C30 -16 43 -7 43 3 C52 3 56 8 56 10 Z" fill="#7B8EA6" opacity="0.28"/>
+          </g>
+        </g>
+          
+        <g transform="translate(432 322) scale(0.6)">
+          <g class="cloud " style="animation-duration:38s;animation-delay:-21s">
+            <path d="M-48 10 C-48 -2 -36 -10 -24 -7 C-18 -22 4 -26 15 -12 C30 -16 43 -7 43 3 C52 3 56 8 56 10 Z" fill="#7B8EA6" opacity="0.2"/>
+          </g>
+        </g>
+      </g>
+        
+      <g class="sky sky-dawn">
+        <rect x="90" y="122" width="600" height="486" fill="url(#sky-dawn)"/>
+        
+          <circle class="sun-halo" cx="548" cy="500" r="86" fill="#FFD9A6" opacity=".22"/>
+          <circle cx="548" cy="500" r="44" fill="#FFE4BA"/>
+          
+        <g transform="translate(204 262) scale(0.9)">
+          <g class="cloud " style="animation-duration:50s;animation-delay:-10s">
+            <path d="M-48 10 C-48 -2 -36 -10 -24 -7 C-18 -22 4 -26 15 -12 C30 -16 43 -7 43 3 C52 3 56 8 56 10 Z" fill="#F8C7B2" opacity="0.72"/>
+          </g>
+        </g>
+          
+        <g transform="translate(486 196) scale(0.64)">
+          <g class="cloud " style="animation-duration:42s;animation-delay:-24s">
+            <path d="M-48 10 C-48 -2 -36 -10 -24 -7 C-18 -22 4 -26 15 -12 C30 -16 43 -7 43 3 C52 3 56 8 56 10 Z" fill="#FAD6C4" opacity="0.58"/>
+          </g>
+        </g>
+      </g>
+        
+      <g class="sky sky-day">
+        <rect x="90" y="122" width="600" height="486" fill="url(#sky-day)"/>
+        
+          <circle class="sun-halo" cx="560" cy="200" r="72" fill="#FFF1C8" opacity=".35"/>
+          <circle cx="560" cy="200" r="38" fill="#FFE9B5"/>
+          
+        <g transform="translate(180 258) scale(0.95)">
+          <g class="cloud " style="animation-duration:46s;animation-delay:-4s">
+            <path d="M-48 10 C-48 -2 -36 -10 -24 -7 C-18 -22 4 -26 15 -12 C30 -16 43 -7 43 3 C52 3 56 8 56 10 Z" fill="#FFFFFF" opacity="0.9"/>
+          </g>
+        </g>
+          
+        <g transform="translate(474 210) scale(0.7)">
+          <g class="cloud " style="animation-duration:36s;animation-delay:-18s">
+            <path d="M-48 10 C-48 -2 -36 -10 -24 -7 C-18 -22 4 -26 15 -12 C30 -16 43 -7 43 3 C52 3 56 8 56 10 Z" fill="#FFFFFF" opacity="0.86"/>
+          </g>
+        </g>
+          
+        <g transform="translate(598 326) scale(0.52)">
+          <g class="cloud " style="animation-duration:54s;animation-delay:-30s">
+            <path d="M-48 10 C-48 -2 -36 -10 -24 -7 C-18 -22 4 -26 15 -12 C30 -16 43 -7 43 3 C52 3 56 8 56 10 Z" fill="#FFFFFF" opacity="0.72"/>
+          </g>
+        </g>
+      </g>
+        
+      <g class="sky sky-dusk">
+        <rect x="90" y="122" width="600" height="486" fill="url(#sky-dusk)"/>
+        
+          <circle class="sun-halo" cx="532" cy="492" r="88" fill="#FFD08A" opacity=".24"/>
+          <circle cx="532" cy="492" r="48" fill="#FFD18B"/>
+          
+        <g transform="translate(228 272) scale(0.88)">
+          <g class="cloud " style="animation-duration:48s;animation-delay:-12s">
+            <path d="M-48 10 C-48 -2 -36 -10 -24 -7 C-18 -22 4 -26 15 -12 C30 -16 43 -7 43 3 C52 3 56 8 56 10 Z" fill="#DE9AA0" opacity="0.55"/>
+          </g>
+        </g>
+          
+        <g transform="translate(500 192) scale(0.68)">
+          <g class="cloud " style="animation-duration:40s;animation-delay:-26s">
+            <path d="M-48 10 C-48 -2 -36 -10 -24 -7 C-18 -22 4 -26 15 -12 C30 -16 43 -7 43 3 C52 3 56 8 56 10 Z" fill="#E9AEA8" opacity="0.48"/>
+          </g>
+        </g>
+          <circle class="twinkle" cx="150" cy="176" r="2.4" fill="#F6E3BE" style="animation-duration:3.6s;animation-delay:-1.4s"/>
+          <circle class="twinkle" cx="340" cy="200" r="2" fill="#F6E3BE" style="animation-duration:4.2s;animation-delay:-0.6s"/>
+      </g>
+
+        <!-- far ridge + city -->
+        <path class="ridge" d="M90 592 C160 562 232 584 300 568 C382 550 468 582 558 562 C620 550 660 568 690 560 V608 H90 Z" fill="#0B1724" opacity=".5"/>
+        <g class="city-shape" fill="#0B1724">
+          <rect x="104" y="516" width="46" height="92" rx="2"/><rect x="156" y="488" width="36" height="120" rx="2"/><line x1="165" y1="488" x2="165" y2="472" stroke="#0B1724" stroke-width="3"/><rect x="198" y="540" width="48" height="68" rx="2"/><rect x="252" y="502" width="32" height="106" rx="2"/><rect x="290" y="470" width="46" height="138" rx="2"/><rect x="300" y="456" width="22" height="14" rx="2"/><line x1="311" y1="456" x2="311" y2="440" stroke="#0B1724" stroke-width="3"/><rect x="342" y="530" width="40" height="78" rx="2"/><rect x="392" y="546" width="30" height="62" rx="2"/><rect x="432" y="506" width="38" height="102" rx="2"/><rect x="476" y="480" width="52" height="128" rx="2"/><rect x="491" y="470" width="20" height="10" rx="2"/><rect x="534" y="532" width="36" height="76" rx="2"/><rect x="576" y="506" width="42" height="102" rx="2"/><rect x="624" y="540" width="46" height="68" rx="2"/>
+        </g>
+        <g class="city-windows" fill="url(#city-win)" opacity=".68">
+          <rect x="104" y="516" width="46" height="92" rx="2"/><rect x="156" y="488" width="36" height="120" rx="2"/><rect x="198" y="540" width="48" height="68" rx="2"/><rect x="252" y="502" width="32" height="106" rx="2"/><rect x="290" y="470" width="46" height="138" rx="2"/><rect x="342" y="530" width="40" height="78" rx="2"/><rect x="392" y="546" width="30" height="62" rx="2"/><rect x="432" y="506" width="38" height="102" rx="2"/><rect x="476" y="480" width="52" height="128" rx="2"/><rect x="534" y="532" width="36" height="76" rx="2"/><rect x="576" y="506" width="42" height="102" rx="2"/><rect x="624" y="540" width="46" height="68" rx="2"/>
+        </g>
+        <g class="city-lights">
+          <circle class="flicker" cx="178" cy="558" r="2.4" fill="#FFD48E" style="animation-delay:-0.4s"/>
+          <circle class="flicker" cx="306" cy="530" r="2.4" fill="#FFD48E" style="animation-delay:-2.2s"/>
+          <circle class="flicker" cx="496" cy="542" r="2.4" fill="#FFD48E" style="animation-delay:-3.6s"/>
+          <circle class="flicker" cx="596" cy="562" r="2.2" fill="#FFD48E" style="animation-delay:-1.4s"/>
+        </g>
+
+        <!-- paper plane -->
+        <g class="plane">
+          <animateMotion dur="18s" repeatCount="indefinite" rotate="auto" keyPoints="0;1;1" keyTimes="0;0.5;1" calcMode="linear" path="M 108 286 C 250 204 430 188 690 252"/>
+          <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.46;0.5;1" dur="18s" repeatCount="indefinite"/>
+          <path d="M0 0 L34 8 L12 13 L8 24 L5 14 L0 0 Z" fill="#F5EBDD"/>
+          <path d="M12 13 L34 8" stroke="#B9AA95" stroke-width="1.6" fill="none"/>
+        </g>
+
+        <!-- glass sheen -->
+        <g fill="#FFFFFF" opacity="0.05">
+          <path d="M96 122 H212 L120 608 H90 V290 Z"/>
+          <path d="M264 122 H296 L204 608 H172 Z"/>
+        </g>
+      </g>
+
+      <!-- mullions -->
+      <rect x="383" y="122" width="14" height="486" fill="#2C211A"/>
+      <rect x="90" y="356" width="600" height="14" fill="#2C211A"/>
+      <rect x="90" y="122" width="600" height="486" rx="16" fill="none" stroke="#0B0806" stroke-width="4" opacity=".55"/>
+      <rect x="52" y="632" width="676" height="24" rx="12" fill="#3B2B22"/>
+      <rect x="64" y="634" width="652" height="4" rx="2" fill="#FFFFFF" opacity=".09"/>
+    </g>
+
+    <!-- BENCH + CAT -->
+    <g class="bench">
+      <ellipse cx="390" cy="956" rx="300" ry="20" fill="#080605" opacity=".35"/>
+      <rect x="86" y="780" width="600" height="46" rx="22" fill="#95482F"/>
+      <path d="M110 790 H662" stroke="#F1B48F" stroke-width="3" stroke-linecap="round" opacity=".25"/>
+      <circle cx="160" cy="800" r="4" fill="#713321" opacity=".7"/>
+      <circle cx="606" cy="800" r="4" fill="#713321" opacity=".7"/>
+      <rect x="72" y="818" width="628" height="108" rx="14" fill="#33251D"/>
+      <rect x="88" y="836" width="268" height="70" rx="8" fill="none" stroke="#4C392C" stroke-width="3"/>
+      <rect x="372" y="836" width="312" height="70" rx="8" fill="none" stroke="#4C392C" stroke-width="3"/>
+      <rect x="204" y="862" width="36" height="8" rx="4" fill="#A27A5C"/>
+      <rect x="510" y="862" width="36" height="8" rx="4" fill="#A27A5C"/>
+      <rect x="88" y="926" width="24" height="28" rx="5" fill="#1A130F"/>
+      <rect x="374" y="926" width="24" height="28" rx="5" fill="#1A130F"/>
+      <rect x="660" y="926" width="24" height="28" rx="5" fill="#1A130F"/>
+    </g>
+
+    <g class="cat" transform="translate(496 684)">
+      <ellipse cx="82" cy="94" rx="74" ry="9" fill="#5C2B1C" opacity=".35"/>
+      <g class="cat-tail">
+        <path d="M142 72 C 180 82 198 56 182 34" fill="none" stroke="#E8D7C1" stroke-width="17" stroke-linecap="round"/>
+        <path d="M182 34" fill="none" stroke="#D6A074" stroke-width="17" stroke-linecap="round" opacity=".8"/>
+      </g>
+      <g class="cat-breathe">
+        <ellipse cx="82" cy="64" rx="64" ry="31" fill="#EADAC5"/>
+        <path d="M66 44 C 82 36 104 38 118 48" fill="none" stroke="#D8C2A5" stroke-width="5" stroke-linecap="round" opacity=".65"/>
+        <circle cx="33" cy="50" r="25" fill="#F0E3D1"/>
+        <path d="M15 38 L11 13 L32 27 Z" fill="#F0E3D1"/>
+        <path d="M19 31 L17 19 L27 27 Z" fill="#D9886A"/>
+        <path d="M44 30 L55 11 L59 37 Z" fill="#F0E3D1"/>
+        <path d="M48 29 L54 19 L56 34 Z" fill="#D9886A"/>
+        <path d="M20 50 Q 26 56 32 50" fill="none" stroke="#3A2A21" stroke-width="3" stroke-linecap="round"/>
+        <path d="M40 50 Q 46 56 52 50" fill="none" stroke="#3A2A21" stroke-width="3" stroke-linecap="round"/>
+        <path d="M34 58 L38 58 L36 62 Z" fill="#C57B62"/>
+        <path d="M36 62 Q 33 67 28 65 M36 62 Q 39 67 44 65" fill="none" stroke="#8F6A55" stroke-width="2" stroke-linecap="round"/>
+        <path d="M4 54 H16 M6 61 H17 M60 56 H70 M59 63 H69" stroke="#C9A78A" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+        <ellipse cx="48" cy="84" rx="19" ry="8" fill="#F0E3D1"/>
+        <ellipse cx="92" cy="86" rx="17" ry="7" fill="#F0E3D1"/>
+      </g>
+      <g class="cat-heart">
+        <path d="M0 7 C-9 -2 -17 6 0 18 C17 6 9 -2 0 7 Z" fill="#E87852"/>
+      </g>
+    </g>
+
+    <!-- WALL CLOCK -->
+    
+    <g class="wall-clock">
+      <circle cx="866" cy="180" r="50" fill="#E9DAC6"/>
+      <circle cx="866" cy="180" r="50" fill="none" stroke="#5B4030" stroke-width="9"/>
+      <circle cx="866" cy="180" r="42" fill="none" stroke="#2B2019" stroke-width="1.5" opacity=".25"/>
+      <line x1="866" y1="148" x2="866" y2="137" stroke="#3C2C23" stroke-width="5" stroke-linecap="round" opacity="0.85"/><line x1="884.5" y1="148" x2="887.5" y2="142.8" stroke="#3C2C23" stroke-width="2.5" stroke-linecap="round" opacity="0.45"/><line x1="898" y1="161.5" x2="903.2" y2="158.5" stroke="#3C2C23" stroke-width="2.5" stroke-linecap="round" opacity="0.45"/><line x1="898" y1="180" x2="909" y2="180" stroke="#3C2C23" stroke-width="5" stroke-linecap="round" opacity="0.85"/><line x1="898" y1="198.5" x2="903.2" y2="201.5" stroke="#3C2C23" stroke-width="2.5" stroke-linecap="round" opacity="0.45"/><line x1="884.5" y1="212" x2="887.5" y2="217.2" stroke="#3C2C23" stroke-width="2.5" stroke-linecap="round" opacity="0.45"/><line x1="866" y1="212" x2="866" y2="223" stroke="#3C2C23" stroke-width="5" stroke-linecap="round" opacity="0.85"/><line x1="847.5" y1="212" x2="844.5" y2="217.2" stroke="#3C2C23" stroke-width="2.5" stroke-linecap="round" opacity="0.45"/><line x1="834" y1="198.5" x2="828.8" y2="201.5" stroke="#3C2C23" stroke-width="2.5" stroke-linecap="round" opacity="0.45"/><line x1="834" y1="180" x2="823" y2="180" stroke="#3C2C23" stroke-width="5" stroke-linecap="round" opacity="0.85"/><line x1="834" y1="161.5" x2="828.8" y2="158.5" stroke="#3C2C23" stroke-width="2.5" stroke-linecap="round" opacity="0.45"/><line x1="847.5" y1="148" x2="844.5" y2="142.8" stroke="#3C2C23" stroke-width="2.5" stroke-linecap="round" opacity="0.45"/>
+      <g class="clock-hour"><line x1="866" y1="180" x2="836" y2="158" stroke="#2A211C" stroke-width="7" stroke-linecap="round"/></g>
+      <g class="clock-minute"><line x1="866" y1="180" x2="896" y2="143" stroke="#2A211C" stroke-width="5" stroke-linecap="round"/></g>
+      <g class="clock-second"><line x1="866" y1="196" x2="866" y2="138" stroke="#C85624" stroke-width="3" stroke-linecap="round"/></g>
+      <circle cx="866" cy="180" r="6" fill="#C85624"/>
+      <circle cx="866" cy="180" r="2.4" fill="#F2E5D3"/>
+    </g>
+
+    <!-- SHELF -->
+    <g class="shelf">
+      <rect x="1012" y="246" width="528" height="16" rx="8" fill="#7C563D"/>
+      <rect x="1012" y="258" width="528" height="6" rx="3" fill="#0B0806" opacity=".28"/>
+      <path d="M1062 262 V295 L1090 262 Z" fill="#453026"/>
+      <path d="M1462 262 V295 L1490 262 Z" fill="#453026"/>
+
+      <rect x="1044" y="152" width="22" height="94" rx="4" fill="#C45C33"/>
+      <path d="M1050 166 H1060 M1050 176 H1060" stroke="#F2D7BA" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+      <rect x="1070" y="132" width="20" height="114" rx="4" fill="#E7D8C1"/>
+      <path d="M1075 148 V214" stroke="#B9A58D" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+      <rect x="1094" y="158" width="26" height="88" rx="4" fill="#3F7067"/>
+      <path d="M1101 172 H1113 M1101 182 H1113" stroke="#E7D8C1" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+      <rect x="1124" y="140" width="22" height="106" rx="4" fill="#D7A14A"/>
+      <rect x="1150" y="168" width="24" height="78" rx="4" fill="#8A5A3F"/>
+      <rect x="1178" y="124" width="24" height="122" rx="4" fill="#E9DCC8"/>
+      <path d="M1185 142 V214" stroke="#B9A58D" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+      <g transform="rotate(14 1204 246)">
+        <rect x="1206" y="162" width="24" height="84" rx="4" fill="#B45439"/>
+        <path d="M1213 176 H1223" stroke="#F2D7BA" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+      </g>
+
+      <!-- trailing plant -->
+      <g class="shelf-plant">
+        <path d="M1270 246 L1281 200 H1323 L1334 246 Z" fill="#B85D38"/>
+        <rect x="1276" y="193" width="52" height="14" rx="6" fill="#CF6E43"/>
+        <path d="M1302 194 C 1298 180 1290 172 1286 166 M1304 194 C 1308 176 1316 168 1322 162 M1303 194 C 1302 178 1304 166 1303 156" fill="none" stroke="#5A8268" stroke-width="5" stroke-linecap="round"/>
+        <ellipse cx="1283" cy="164" rx="8" ry="15" transform="rotate(-28 1283 164)" fill="#7CA383"/>
+        <ellipse cx="1324" cy="160" rx="8" ry="15" transform="rotate(30 1324 160)" fill="#6A9477"/>
+        <ellipse cx="1303" cy="152" rx="8" ry="16" fill="#85AB8C"/>
+        <g class="vine v1">
+          <path d="M1290 246 C 1284 292 1266 322 1250 356" fill="none" stroke="#5A8268" stroke-width="5" stroke-linecap="round"/>
+          <ellipse cx="1274" cy="300" rx="7" ry="13" transform="rotate(-38 1274 300)" fill="#7CA383"/>
+          <ellipse cx="1256" cy="338" rx="7" ry="13" transform="rotate(-30 1256 338)" fill="#6A9477"/>
+          <ellipse cx="1249" cy="370" rx="7" ry="12" transform="rotate(12 1249 370)" fill="#7CA383"/>
+        </g>
+        <g class="vine v2">
+          <path d="M1316 246 C 1326 292 1340 330 1334 374" fill="none" stroke="#5A8268" stroke-width="5" stroke-linecap="round"/>
+          <ellipse cx="1330" cy="294" rx="7" ry="13" transform="rotate(34 1330 294)" fill="#6A9477"/>
+          <ellipse cx="1339" cy="332" rx="7" ry="12" transform="rotate(24 1339 332)" fill="#85AB8C"/>
+          <ellipse cx="1335" cy="366" rx="7" ry="12" transform="rotate(-14 1335 366)" fill="#7CA383"/>
+        </g>
+      </g>
+
+      <!-- little frame -->
+      <g transform="rotate(-3 1425 200)">
+        <rect x="1382" y="154" width="86" height="92" rx="6" fill="#EADBC8" stroke="#6C4A35" stroke-width="6"/>
+        <circle cx="1425" cy="186" r="18" fill="#D2632F"/>
+        <path d="M1394 228 L1425 204 L1456 228" fill="none" stroke="#2B2019" stroke-width="5" stroke-linejoin="round"/>
+      </g>
+    </g>
+
+    <!-- DESK -->
+    <g class="desk">
+      <ellipse cx="1140" cy="986" rx="470" ry="26" fill="#090605" opacity=".35"/>
+      <rect x="770" y="730" width="26" height="248" rx="4" fill="#3C2A20"/>
+      <rect x="1388" y="730" width="154" height="250" rx="8" fill="#3C2A20"/>
+      <path d="M1404 770 H1526 M1404 834 H1526 M1404 898 H1526" stroke="#5A4031" stroke-width="3"/>
+      <rect x="1448" y="786" width="34" height="8" rx="4" fill="#A27A5C"/>
+      <rect x="1448" y="850" width="34" height="8" rx="4" fill="#A27A5C"/>
+      <rect x="1448" y="914" width="34" height="8" rx="4" fill="#A27A5C"/>
+      <rect x="788" y="736" width="590" height="12" fill="#0D0907" opacity=".24"/>
+      <rect x="736" y="692" width="840" height="28" rx="10" fill="#B37A54"/>
+      <rect x="742" y="694" width="828" height="6" rx="3" fill="#F1C6A2" opacity=".35"/>
+      <rect x="736" y="714" width="840" height="18" rx="9" fill="#7B4F36"/>
+    </g>
+
+    <!-- LAMP CONE + POOL -->
+    <g class="lamp-glow">
+      <path d="M1302 432 L1468 424 L1572 692 L1198 694 Z" fill="url(#lamp-cone)" opacity=".62"/>
+      <ellipse cx="1376" cy="696" rx="188" ry="22" fill="url(#desk-pool)"/>
+    </g>
+
+    <!-- DESK PLANT -->
+    <g class="plant">
+      <ellipse cx="812" cy="692" rx="50" ry="8" fill="#4A2A1D" opacity=".5"/>
+      <path d="M812 624 C 808 584 808 528 812 482" fill="none" stroke="#4E735D" stroke-width="5" stroke-linecap="round"/>
+      <path d="M810 618 C 794 596 780 576 776 552 M814 618 C 832 596 846 574 848 552 M810 622 C 790 606 774 594 764 584 M814 622 C 836 608 852 594 862 586" fill="none" stroke="#4E735D" stroke-width="4" stroke-linecap="round"/>
+
+      <g class="sway leaf-a" style="animation-duration:6.8s">
+        <ellipse cx="812" cy="502" rx="19" ry="68" fill="#7CA383"/>
+        <path d="M812 562 V444" stroke="#4F735C" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+      </g>
+      <g class="sway leaf-b" style="transform-origin:812px 618px;animation-duration:7.6s;animation-delay:-2s">
+        <ellipse cx="777" cy="548" rx="17" ry="52" transform="rotate(-36 777 548)" fill="#5C866C"/>
+        <line x1="796" y1="574" x2="758" y2="522" stroke="#436A55" stroke-width="2.5" stroke-linecap="round" opacity=".5"/>
+      </g>
+      <g class="sway leaf-c" style="transform-origin:812px 618px;animation-duration:8.2s;animation-delay:-3.4s">
+        <ellipse cx="847" cy="545" rx="17" ry="52" transform="rotate(36 847 545)" fill="#8AAE8D"/>
+        <line x1="828" y1="572" x2="866" y2="518" stroke="#5D8169" stroke-width="2.5" stroke-linecap="round" opacity=".5"/>
+      </g>
+      <g class="sway leaf-d" style="transform-origin:812px 620px;animation-duration:6.2s;animation-delay:-1.1s">
+        <ellipse cx="762" cy="588" rx="13" ry="36" transform="rotate(-66 762 588)" fill="#8AAE8D"/>
+      </g>
+      <g class="sway leaf-e" style="transform-origin:812px 620px;animation-duration:6.6s;animation-delay:-2.6s">
+        <ellipse cx="864" cy="588" rx="13" ry="36" transform="rotate(62 864 588)" fill="#5C866C"/>
+      </g>
+
+      <g class="drops" fill="#BFE2DE">
+        <path class="drop" style="animation-delay:.05s" d="M780 500 q-7 10 0 14 q7 -4 0 -14"/>
+        <path class="drop" style="animation-delay:.22s" d="M842 520 q-6 9 0 12 q6 -3 0 -12"/>
+        <path class="drop" style="animation-delay:.12s" d="M804 476 q-6 9 0 12 q6 -3 0 -12"/>
+      </g>
+
+      <path d="M776 632 H850 L842 692 H784 Z" fill="#B75D37"/>
+      <path d="M784 646 H844 L838 692 H790 Z" fill="#9E4C2C" opacity=".5"/>
+      <rect x="768" y="618" width="90" height="18" rx="8" fill="#D07147"/>
+    </g>
+
+    <!-- MONITOR -->
+    <g class="monitor">
+      <ellipse class="screen-glow" cx="1130" cy="494" rx="300" ry="198" fill="url(#screen-bloom)"/>
+      <rect x="1110" y="636" width="40" height="44" fill="#31261F"/>
+      <rect x="1054" y="678" width="152" height="15" rx="7.5" fill="#2B211B" stroke="#604A3B" stroke-width="2"/>
+      <rect x="894" y="344" width="472" height="304" rx="24" fill="#1B1512" stroke="#5A4639" stroke-width="5"/>
+      <rect x="912" y="362" width="436" height="268" rx="14" fill="#14100E"/>
+      <g clip-path="url(#screen-clip)">
+        <rect x="912" y="362" width="436" height="268" fill="#16110F"/>
+        <rect x="912" y="362" width="436" height="36" fill="#211A16"/>
+        <circle cx="934" cy="380" r="5" fill="#D96532"/>
+        <circle cx="950" cy="380" r="5" fill="#E5B25D"/>
+        <circle cx="966" cy="380" r="5" fill="#71977D"/>
+        <text x="1000" y="386" class="mono" font-size="15" fill="#9C8877">studio — 48</text>
+        <rect x="912" y="398" width="436" height="1.5" fill="#F6EEE3" opacity=".07"/>
+
+        <g class="screen-content">
+          <text data-screen="kicker" x="948" y="442" class="sans" font-size="15" font-weight="700" letter-spacing="2.2" fill="#EF8552">STUDIO 48 · KOLKATA</text>
+          <text data-screen="title" x="944" y="507" class="sans" font-size="52" font-weight="700" letter-spacing="-1.5" fill="#F6EEE3">hello.</text>
+          <text data-screen="line1" x="948" y="551" class="sans" font-size="23" fill="#CBB8A4">I turn small problems into</text>
+          <text data-screen="line2" x="948" y="582" class="sans" font-size="23" fill="#CBB8A4">useful software.</text>
+          <rect x="948" y="606" width="44" height="5" rx="2.5" fill="#D96532"/>
+          <rect x="1000" y="606" width="16" height="5" rx="2.5" fill="#F6EEE3" opacity=".22"/>
+          <rect x="1024" y="606" width="16" height="5" rx="2.5" fill="#F6EEE3" opacity=".12"/>
+        </g>
+
+        <g class="eq">
+          <rect class="eq-bar" x="1270" y="442" width="8" height="18" rx="4" fill="#F6EEE3" opacity=".35"/>
+          <rect class="eq-bar" x="1284" y="432" width="8" height="28" rx="4" fill="#F0B25C"/>
+          <rect class="eq-bar" x="1298" y="438" width="8" height="22" rx="4" fill="#D96532"/>
+          <rect class="eq-bar" x="1312" y="424" width="8" height="36" rx="4" fill="#F0B25C"/>
+          <rect class="eq-bar" x="1326" y="434" width="8" height="26" rx="4" fill="#F6EEE3" opacity=".35"/>
+        </g>
+
+        <rect class="scan-line" x="912" y="362" width="436" height="2" fill="#F6EEE3" opacity=".07"/>
+      </g>
+      <circle cx="1130" cy="642" r="2.6" fill="#6C5848"/>
+    </g>
+
+    <!-- MUG -->
+    <g class="mug">
+      <g class="steam-wrap" fill="none" stroke="#F6EEE3" stroke-width="4" stroke-linecap="round">
+        <path class="steam" style="animation-delay:0s" d="M884 630 C 874 614 894 602 886 586"/>
+        <path class="steam" style="animation-delay:-1.4s" d="M898 632 C 908 616 888 602 898 584"/>
+        <path class="steam" style="animation-delay:-2.7s" d="M910 628 C 902 616 916 604 910 592"/>
+      </g>
+      <path d="M928 656 C 950 656 950 680 928 680" fill="none" stroke="#E8D9C5" stroke-width="8" stroke-linecap="round"/>
+      <path d="M862 646 H922 V680 C 922 688 916 694 908 694 H876 C 868 694 862 688 862 680 Z" fill="#EADBC8"/>
+      <ellipse cx="892" cy="646" rx="30" ry="6" fill="#C9A78A"/>
+      <ellipse cx="892" cy="646" rx="23" ry="3.6" fill="#5A3A28"/>
+      <rect x="863" y="665" width="58" height="7" fill="#C86033"/>
+    </g>
+
+    <!-- LAMP -->
+    <g class="lamp">
+      <ellipse cx="1488" cy="690" rx="48" ry="10" fill="#211813" stroke="#6B5140" stroke-width="3"/>
+      <path d="M1488 682 C 1488 594 1560 548 1552 444 C 1546 372 1492 338 1424 354" fill="none" stroke="#D9C3A8" stroke-width="9" stroke-linecap="round"/>
+      <circle cx="1424" cy="354" r="8" fill="#D9C3A8"/>
+      <g transform="rotate(24 1424 354)">
+        <path class="shade" d="M1386 350 H1462 L1506 434 H1342 Z" fill="#D06232"/>
+        <rect x="1418" y="336" width="12" height="18" rx="5" fill="#D06232"/>
+        <ellipse cx="1424" cy="434" rx="82" ry="11" fill="#F7C36A"/>
+        <ellipse cx="1424" cy="434" rx="62" ry="7" fill="#FFE2A4" opacity=".9"/>
+        <circle class="bulb" cx="1424" cy="438" r="12" fill="#FFE2A4"/>
+      </g>
+    </g>
+
+    <rect width="1600" height="1040" fill="url(#vignette)" pointer-events="none"/>
+  </g>
+            </svg>
+            <div class="hotspots" role="group" aria-label="Things to explore in the studio">
+              <button class="hotspot" type="button" data-object="window" style="--x:24.4%;--y:33.7%" aria-label="Window: change the time of day"><span class="hotspot-dot" aria-hidden="true"></span><span class="hotspot-label" aria-hidden="true">Window</span></button>
+              <button class="hotspot" type="button" data-object="monitor" style="--x:70.6%;--y:65.7%" aria-label="Monitor: see selected work"><span class="hotspot-dot" aria-hidden="true"></span><span class="hotspot-label" aria-hidden="true">Monitor</span></button>
+              <button class="hotspot" type="button" data-object="lamp" style="--x:88.6%;--y:38.5%" aria-label="Lamp: switch the lamp on or off"><span class="hotspot-dot" aria-hidden="true"></span><span class="hotspot-label" aria-hidden="true">Lamp</span></button>
+              <button class="hotspot" type="button" data-object="mug" style="--x:55.8%;--y:63.3%" aria-label="Mug: take a small pause"><span class="hotspot-dot" aria-hidden="true"></span><span class="hotspot-label" aria-hidden="true">Mug</span></button>
+              <button class="hotspot" type="button" data-object="plant" style="--x:50.7%;--y:53.9%" aria-label="Plant: water it"><span class="hotspot-dot" aria-hidden="true"></span><span class="hotspot-label" aria-hidden="true">Plant</span></button>
+              <button class="hotspot" type="button" data-object="cat" style="--x:35.4%;--y:70.2%" aria-label="Cat: say hello"><span class="hotspot-dot" aria-hidden="true"></span><span class="hotspot-label" aria-hidden="true">Cat</span></button>
+              <button class="hotspot" type="button" data-object="clock" style="--x:54.1%;--y:17.3%" aria-label="Clock: read a small reminder"><span class="hotspot-dot" aria-hidden="true"></span><span class="hotspot-label" aria-hidden="true">Clock</span></button>
+              <button class="hotspot" type="button" data-object="shelf" style="--x:77.8%;--y:22.7%" aria-label="Shelf: pick a project"><span class="hotspot-dot" aria-hidden="true"></span><span class="hotspot-label" aria-hidden="true">Shelf</span></button>
+            </div>
+          </div>
+          <div class="stage-bar">
+            <div class="time-group" role="group" aria-label="Time of day">
+              <button class="time-btn" type="button" data-time="dawn" aria-pressed="false">Dawn</button>
+              <button class="time-btn" type="button" data-time="day" aria-pressed="false">Day</button>
+              <button class="time-btn" type="button" data-time="dusk" aria-pressed="false">Dusk</button>
+              <button class="time-btn" type="button" data-time="night" aria-pressed="true">Night</button>
+            </div>
+            <div class="stage-tools">
+              <button class="tool-btn" type="button" id="lampBtn" aria-pressed="true" aria-label="Turn the lamp off">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3Z"/></svg>
+                <span>Lamp on</span>
+              </button>
+              <button class="tool-btn" type="button" id="calmBtn" aria-pressed="false" aria-label="Pause or resume ambient motion">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2M4 15c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2"/></svg>
+                <span>Calm</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="object-chips" role="group" aria-label="Explore the studio">
+          <span class="chips-label">Explore</span>
+          <button type="button" data-object="monitor">Monitor</button><button type="button" data-object="window">Window</button><button type="button" data-object="lamp">Lamp</button><button type="button" data-object="mug">Mug</button><button type="button" data-object="plant">Plant</button><button type="button" data-object="cat">Cat</button><button type="button" data-object="clock">Clock</button><button type="button" data-object="shelf">Shelf</button>
+        </div>
+
+        <p class="stage-caption reveal" style="--i:4"><span class="caption-line" aria-hidden="true"></span>One room, six projects, four moods. Click anything in the scene — the dots are doors.</p>
+      </div>
+
+      <div class="panel-wrap reveal" style="--i:4">
+        <aside class="info-panel" id="infoPanel" aria-live="polite" aria-atomic="true">
+          <div class="panel-body">
+            <p class="panel-kicker">THE STUDIO · WELCOME</p>
+            <h3 class="panel-title">Stay a while.</h3>
+            <p class="panel-text">This is where most ideas start — a quiet desk, a warm lamp and too many thoughts. Click anything in the room. Each object has a small story.</p>
+            <div class="panel-actions">
+              <button class="p-btn p-btn-primary" type="button" data-action="open-monitor">See what is on the monitor <span aria-hidden="true">→</span></button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="work wrap" id="work" aria-labelledby="work-title">
+      <div class="section-head reveal">
+        <p class="eyebrow">Selected work</p>
+        <h2 id="work-title">Built to be <span class="serif">useful.</span></h2>
+        <p class="section-note">Six small products, each made to answer a real question. Open a live site, read the code, or watch it appear on the studio monitor.</p>
+      </div>
+      <div class="work-grid">
+        <article class="work-card reveal" style="--i:0">
+          <div class="work-top">
+            <div class="work-mark mark-brandora" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="#2B201B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 17 L24 7 L41 17 Z" fill="#C55524" stroke="#2B201B"/>
+    <path d="M11 21 V35 M19 21 V35 M29 21 V35 M37 21 V35"/>
+    <path d="M6 18 H42 M7 40 H41" stroke-width="3"/>
+  </svg></div>
+            <span class="work-num">01</span>
+          </div>
+          <h3><a href="https://brandora-kappa-one.vercel.app" target="_blank" rel="noreferrer">Brandora <span aria-hidden="true">↗</span></a></h3>
+          <p>A living museum of global business history — brand journeys, founders, products, timelines and the lessons behind them.</p>
+          <ul class="tags work-tags" aria-label="Built with"><li>React</li><li>TypeScript</li><li>Supabase</li><li>Groq</li></ul>
+          <div class="work-foot">
+            <a class="work-live" href="https://brandora-kappa-one.vercel.app" target="_blank" rel="noreferrer">Live <span aria-hidden="true">↗</span></a>
+            <a class="work-code" href="https://github.com/biswasnirmalya48-lgtm/Brandora" target="_blank" rel="noreferrer">Code</a>
+            <button class="peek" type="button" data-project="brandora" aria-label="Show Brandora on the studio monitor">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+              Show in studio
+            </button>
+          </div>
+        </article>
+        <article class="work-card reveal" style="--i:1">
+          <div class="work-top">
+            <div class="work-mark mark-nutridoc" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="#2B201B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 18 C20 14 11 15 11 24 C11 33 17 40 22 40 C23 40 23.6 39.5 24 39 C24.4 39.5 25 40 26 40 C31 40 37 33 37 24 C37 15 28 14 24 18 Z" fill="#FBF7F1"/>
+    <path d="M24 17 C24 12 27 9 32 8 C31 13 28 16 24 17 Z" fill="#7CA383" stroke-width="2.2"/>
+    <path d="M15 27 H19.5 L22 22 L25.5 32 L28 26.5 H33.5" stroke="#C55524"/>
+  </svg></div>
+            <span class="work-num">02</span>
+          </div>
+          <h3><a href="https://nutridoc-nu.vercel.app" target="_blank" rel="noreferrer">NutriDoc <span aria-hidden="true">↗</span></a></h3>
+          <p>Scan packaged food for a clear nutrition score, or upload a medical report and read it in plain language.</p>
+          <ul class="tags work-tags" aria-label="Built with"><li>React</li><li>Vite</li><li>Firebase</li><li>AI</li></ul>
+          <div class="work-foot">
+            <a class="work-live" href="https://nutridoc-nu.vercel.app" target="_blank" rel="noreferrer">Live <span aria-hidden="true">↗</span></a>
+            <a class="work-code" href="https://github.com/biswasnirmalya48-lgtm/NutriDoc" target="_blank" rel="noreferrer">Code</a>
+            <button class="peek" type="button" data-project="nutridoc" aria-label="Show NutriDoc on the studio monitor">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+              Show in studio
+            </button>
+          </div>
+        </article>
+        <article class="work-card reveal" style="--i:2">
+          <div class="work-top">
+            <div class="work-mark mark-abohaoa" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="#2B201B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle class="mark-sun" cx="32" cy="15" r="7" fill="#E7A957" stroke-width="2.4"/>
+    <path d="M32 3 V5 M32 25 V27 M20 15 H22 M42 15 H44 M23.5 6.5 L25 8 M39 22 L40.5 23.5 M40.5 6.5 L39 8 M25 22 L23.5 23.5" stroke-width="2.2"/>
+    <path d="M9 32 C9 27 13 24 18 25 C20 19 29 19 31 25 C37 24 40 27 40 31 C40 34 38 36 35 36 H14 C11 36 9 34.5 9 32 Z" fill="#FBF7F1"/>
+    <path d="M8 42 C11 40 14 40 17 42 M24 42 C27 40 30 40 33 42" stroke="#4E8CA0" stroke-width="2.4"/>
+  </svg></div>
+            <span class="work-num">03</span>
+          </div>
+          <h3><a href="https://abohaoa.vercel.app" target="_blank" rel="noreferrer">Abohaoa <span aria-hidden="true">↗</span></a></h3>
+          <p>A calm weather page. Sky, light, clouds, rain, snow, wind and lightning follow the live weather, time of day and sun position.</p>
+          <ul class="tags work-tags" aria-label="Built with"><li>React</li><li>TypeScript</li><li>Framer Motion</li><li>Zustand</li></ul>
+          <div class="work-foot">
+            <a class="work-live" href="https://abohaoa.vercel.app" target="_blank" rel="noreferrer">Live <span aria-hidden="true">↗</span></a>
+            <a class="work-code" href="https://github.com/biswasnirmalya48-lgtm/Abohaoa" target="_blank" rel="noreferrer">Code</a>
+            <button class="peek" type="button" data-project="abohaoa" aria-label="Show Abohaoa on the studio monitor">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+              Show in studio
+            </button>
+          </div>
+        </article>
+        <article class="work-card reveal" style="--i:0">
+          <div class="work-top">
+            <div class="work-mark mark-pucho" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="#2B201B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path class="mark-float" d="M35 4 Q36 2 37 4 Q39 5 37 6 Q36 8 35 6 Q33 5 35 4 Z" fill="#E7A957" stroke="none"/>
+    <path d="M9 13 C9 10 11 9 14 9 H33 C37 9 39 11 39 15 V26 C39 30 37 32 33 32 H23 L15 39 V32 H14 C11 32 9 30 9 26 Z" fill="#FBF7F1"/>
+    <circle class="mark-pulse" cx="17" cy="21" r="2.2" fill="#C55524" stroke="none"/>
+    <circle cx="24" cy="21" r="2.2" fill="#2B201B" stroke="none"/>
+    <circle class="mark-pulse" style="animation-delay:.3s" cx="31" cy="21" r="2.2" fill="#C55524" stroke="none"/>
+  </svg></div>
+            <span class="work-num">04</span>
+          </div>
+          <h3><a href="https://pucho-ai.vercel.app" target="_blank" rel="noreferrer">Pucho <span aria-hidden="true">↗</span></a></h3>
+          <p>A fast AI assistant that streams answers, keeps chats and projects, reads files, and talks in English, Hindi, Bengali or Hinglish.</p>
+          <ul class="tags work-tags" aria-label="Built with"><li>React</li><li>Express</li><li>Groq</li><li>SSE</li></ul>
+          <div class="work-foot">
+            <a class="work-live" href="https://pucho-ai.vercel.app" target="_blank" rel="noreferrer">Live <span aria-hidden="true">↗</span></a>
+            <a class="work-code" href="https://github.com/biswasnirmalya48-lgtm/Pucho-web" target="_blank" rel="noreferrer">Code</a>
+            <button class="peek" type="button" data-project="pucho" aria-label="Show Pucho on the studio monitor">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+              Show in studio
+            </button>
+          </div>
+        </article>
+        <article class="work-card reveal" style="--i:1">
+          <div class="work-top">
+            <div class="work-mark mark-khoroch" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="#2B201B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="32" cy="18" r="10" fill="#E7A957"/>
+    <path d="M32 12 V24 M28 16 H36" stroke="#2B201B" stroke-width="2.1"/>
+    <circle cx="19" cy="27" r="12" fill="#FBF7F1"/>
+    <path d="M19 20 V34 M14.5 23 H23.5 M14.5 28 H21.5" stroke="#C55524" stroke-width="2.3"/>
+  </svg></div>
+            <span class="work-num">05</span>
+          </div>
+          <h3><a href="https://takamati-matitaka.vercel.app" target="_blank" rel="noreferrer">Khoroch <span aria-hidden="true">↗</span></a></h3>
+          <p>A shared flat expense tracker for cash and online spends. It splits costs, settles balances and accepts expenses in plain language.</p>
+          <ul class="tags work-tags" aria-label="Built with"><li>React</li><li>Vite</li><li>Cloudflare D1</li><li>Groq</li></ul>
+          <div class="work-foot">
+            <a class="work-live" href="https://takamati-matitaka.vercel.app" target="_blank" rel="noreferrer">Live <span aria-hidden="true">↗</span></a>
+            <a class="work-code" href="https://github.com/biswasnirmalya48-lgtm/Khoroch" target="_blank" rel="noreferrer">Code</a>
+            <button class="peek" type="button" data-project="khoroch" aria-label="Show Khoroch on the studio monitor">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+              Show in studio
+            </button>
+          </div>
+        </article>
+        <article class="work-card reveal" style="--i:2">
+          <div class="work-top">
+            <div class="work-mark mark-suncove" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="#2B201B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle class="mark-sun" cx="35" cy="13" r="7" fill="#E7A957" stroke-width="2.4"/>
+    <path d="M5 32 C10 28 15 36 20 32 C25 28 30 36 35 32 C38 29.5 40 31 43 32" stroke="#3C7D8C"/>
+    <path d="M5 41 C10 37 15 45 20 41 C25 37 30 45 35 41 C38 38.5 40 40 43 41" stroke="#3C7D8C" opacity=".55"/>
+    <path d="M16 24 L30 28 L17 30 Z" fill="#C55524" stroke-width="2.2"/>
+    <path d="M23 27 V15 L31 27 Z" fill="#FBF7F1" stroke-width="2.2"/>
+  </svg></div>
+            <span class="work-num">06</span>
+          </div>
+          <h3><a href="https://suncove-xi.vercel.app" target="_blank" rel="noreferrer">Suncove <span aria-hidden="true">↗</span></a></h3>
+          <p>A sunlit 2D arcade game. Pilot a coral skiff through a turquoise cove, dodge enemies and collect golden doubloon combos.</p>
+          <ul class="tags work-tags" aria-label="Built with"><li>React</li><li>TypeScript</li><li>Canvas</li><li>Vite</li></ul>
+          <div class="work-foot">
+            <a class="work-live" href="https://suncove-xi.vercel.app" target="_blank" rel="noreferrer">Live <span aria-hidden="true">↗</span></a>
+            
+            <button class="peek" type="button" data-project="suncove" aria-label="Show Suncove on the studio monitor">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+              Show in studio
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about wrap" id="about" aria-labelledby="about-title">
+      <div class="about-head reveal">
+        <p class="eyebrow">About</p>
+        <h2 id="about-title">Curious by default.<br><span class="serif">Calm by design.</span></h2>
+      </div>
+      <div class="about-body reveal" style="--i:1">
+        <p class="about-lead">I study B.Tech CSE (AIML) at IEM Kolkata and learn by building. I turn small problems I hit myself into finished apps — each with a live link and a README a stranger can follow.</p>
+        <p>I work mostly with React, TypeScript, Vite and Tailwind, add AI only where it helps, and ship on Vercel with Firebase or Supabase. Good software, to me, feels quiet: it does one job well and stays out of the way.</p>
+        <div class="facts">
+          <div class="fact"><span>Based in</span><strong>Kolkata, India</strong></div>
+          <div class="fact"><span>Studying</span><strong>B.Tech CSE (AIML), IEM Kolkata</strong></div>
+          <div class="fact"><span>Daily tools</span><strong>React · TypeScript · Vite · Tailwind</strong></div>
+          <div class="fact"><span>Also works with</span><strong>Express · Firebase · Supabase · Python</strong></div>
+        </div>
+        <div class="about-links">
+          <a href="mailto:biswasnirmalya48@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/nirmalya-biswas-13bbba42a" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/biswasnirmalya48-lgtm" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact wrap reveal" aria-labelledby="contact-title">
+      <div class="contact-card">
+        <div>
+          <p class="eyebrow eyebrow-light">Say hello</p>
+          <h2 id="contact-title">Have a small problem<br><span class="serif">worth solving?</span></h2>
+        </div>
+        <div class="contact-cta">
+          <a class="btn btn-cream" href="mailto:biswasnirmalya48@gmail.com">biswasnirmalya48@gmail.com <span class="btn-arrow" aria-hidden="true">↗</span></a>
+          <p>Always glad to talk about ideas, projects and things worth building.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>© 2026 Nirmalya Biswas. Built with care in Kolkata.</p>
+    <div><a href="#top">Back to top ↑</a> <span class="sep">·</span> <a href="https://github.com/biswasnirmalya48-lgtm/biswasnirmalya48-lgtm" target="_blank" rel="noreferrer">Source</a></div>
+  </footer>
+
+  <script src="./studio.js" defer></script>
+</body>
+</html>
