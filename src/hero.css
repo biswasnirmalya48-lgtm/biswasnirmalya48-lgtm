@@ -50,7 +50,8 @@ text { font-kerning: normal; }
 .hero-cycle .bulb { transition: none; animation: h-bulb 40s linear infinite; }
 .hero-cycle .shade { transition: none; animation: h-shade 40s linear infinite; }
 .hero-cycle .sun-patch { opacity: 0; animation: h-sun-patch 40s linear infinite; }
-/* the cat sleeps on its cushion for the whole loop; its breath, tail and zzz keep moving */
+.hero-cycle .cat { animation: h-scene-cat 40s linear infinite; }
+.hero-cycle .zzz { animation: h-zzz-vis 40s linear infinite; }
 
 @keyframes h-sky-morning {
   0%, 17.5% { opacity: 1; } 20% { opacity: 0; } 97.5% { opacity: 0; } 100% { opacity: 1; }
@@ -149,6 +150,166 @@ text { font-kerning: normal; }
   100% { transform: translate(12px, -26px) scale(1.1); opacity: 0; }
 }
 
+@keyframes h-scene-cat {
+  0%, 20% { opacity: 1; } 20.6%, 96.2% { opacity: 0; } 97.4%, 100% { opacity: 1; }
+}
+@keyframes h-zzz-vis {
+  0%, 20% { opacity: 1; } 20.6%, 96.2% { opacity: 0; } 97.4%, 100% { opacity: 1; }
+}
+
+/* ---------- the climber: hops down with gravity, walks to the rope, hauls up, crosses the name, climbs down and curls home ---------- */
+.trip-cat { opacity: 0; animation: h-trip-cat 40s linear infinite; }
+.trip-bob { animation: h-trip-bob-step .29s ease-in-out 10 alternate 10.6s, h-trip-bob-step .29s ease-in-out 16 alternate 21.3s, h-trip-bob-step .29s ease-in-out 16 alternate 27s, h-trip-bob-step .24s ease-in-out 6 alternate 35.8s; }
+.trip-leg { transform-box: fill-box; transform-origin: 50% 0%; animation: h-trip-step .29s ease-in-out 10 alternate 10.6s, h-trip-step .29s ease-in-out 16 alternate 21.3s, h-trip-step .29s ease-in-out 16 alternate 27s, h-trip-step .24s ease-in-out 6 alternate 35.8s; }
+.trip-leg.l2, .trip-leg.l3 { animation-direction: alternate-reverse, alternate-reverse, alternate-reverse, alternate-reverse; }
+.trip-tail { transform-box: fill-box; transform-origin: 6% 84%; animation: h-trip-tail 2.2s ease-in-out infinite alternate; }
+.trip-shadow { animation: h-trip-shadow 40s linear infinite; }
+
+@keyframes h-trip-bob-step { from { transform: translateY(0); } to { transform: translateY(-3.2px); } }
+@keyframes h-trip-step { from { transform: rotate(-16deg); } to { transform: rotate(16deg); } }
+@keyframes h-trip-tail { from { transform: rotate(-8deg); } to { transform: rotate(10deg); } }
+@keyframes h-trip-shadow {
+  0%, 22.4% { opacity: .95; } 23.1% { opacity: .3; } 24.4% { opacity: .2; } 25.2%, 94.2% { opacity: .95; }
+  94.5% { opacity: .35; } 94.7% { opacity: .45; } 94.9%, 100% { opacity: .95; }
+}
+@keyframes h-trip-cat {
+  0% { opacity: 0; transform: translate(0px, 0px); }
+  20% { opacity: 0; transform: translate(0px, 0px); animation-timing-function: linear; }
+  20.6% { opacity: 1; transform: translate(0px, 0px); animation-timing-function: cubic-bezier(.3,.7,.4,1); }
+  21.3% { transform: translate(0px, -7px) scale(1, 1.035); animation-timing-function: ease-in-out; }
+  22% { transform: translate(0px, -3px) scale(1, 1.01); animation-timing-function: ease-in-out; }
+  22.4% { transform: translate(0px, 2px) scale(1.035, .95); animation-timing-function: cubic-bezier(.2,.65,.3,1); }
+  23.1% { transform: translate(-22px, -14px) scale(1, 1.04); animation-timing-function: cubic-bezier(.55,0,.9,.55); }
+  24.4% { transform: translate(-78px, 78px) scale(1, 1.02); animation-timing-function: linear; }
+  25.2% { transform: translate(-119px, 198px) scale(1.07, .86); animation-timing-function: ease-out; }
+  25.7% { transform: translate(-119px, 194px) scale(.985, 1.025); animation-timing-function: ease-in-out; }
+  26.1% { transform: translate(-119px, 198px) scale(1, 1); animation-timing-function: linear; }
+  29.5% { transform: translate(-570px, 198px); animation-timing-function: linear; }
+  32% { transform: translate(-934px, 198px); animation-timing-function: linear; }
+  34.3% { transform: translate(-1269px, 198px) scale(1, 1); animation-timing-function: ease-in-out; }
+  34.9% { transform: translate(-1269px, 196px) scale(1, 1.01); animation-timing-function: ease-in-out; }
+  35.3% { transform: translate(-1269px, 198px) scale(1, 1); animation-timing-function: ease-in-out; }
+  35.8% { transform: translate(-1269px, 190px) scale(-1, 1); animation-timing-function: cubic-bezier(.2,.7,.3,1); }
+  36.1% { transform: translate(-1269px, 183px) scale(-1, 1.035); opacity: 1; animation-timing-function: linear; }
+  36.6% { transform: translate(-1269px, 183px) scale(-1, 1.035); opacity: 0; }
+  51.6% { transform: translate(-1319px, -693px) scale(1, 1); opacity: 0; animation-timing-function: ease-out; }
+  52.2% { transform: translate(-1319px, -693px) scale(1, 1); opacity: 1; animation-timing-function: ease-out; }
+  52.7% { transform: translate(-1319px, -696px) scale(1.012, .975); animation-timing-function: ease-in-out; }
+  53.1% { transform: translate(-1319px, -693px) scale(1, 1); animation-timing-function: linear; }
+  54.8% { transform: translate(-1409px, -692px); animation-timing-function: linear; }
+  56.4% { transform: translate(-1489px, -691px); animation-timing-function: ease-in-out; }
+  57.4% { transform: translate(-1547px, -749px); animation-timing-function: ease-in-out; }
+  58.5% { transform: translate(-1599px, -692px); animation-timing-function: linear; }
+  60.1% { transform: translate(-1729px, -691px); animation-timing-function: linear; }
+  61.8% { transform: translate(-1879px, -691px); animation-timing-function: linear; }
+  63.1% { transform: translate(-1969px, -691px); animation-timing-function: ease-in-out; }
+  64.1% { transform: translate(-2024px, -745px); animation-timing-function: ease-in-out; }
+  64.8% { transform: translate(-2119px, -746px); animation-timing-function: ease-out; }
+  65.4% { transform: translate(-2179px, -746px); animation-timing-function: linear; }
+  67.4% { transform: translate(-2179px, -746px); animation-timing-function: ease-in-out; }
+  68.1% { transform: translate(-2119px, -746px); animation-timing-function: linear; }
+  68.9% { transform: translate(-2024px, -745px); animation-timing-function: ease-in-out; }
+  69.8% { transform: translate(-1969px, -691px); animation-timing-function: linear; }
+  71% { transform: translate(-1879px, -691px); animation-timing-function: linear; }
+  72.6% { transform: translate(-1729px, -691px); animation-timing-function: linear; }
+  74.1% { transform: translate(-1599px, -692px); animation-timing-function: ease-in-out; }
+  75.1% { transform: translate(-1547px, -749px); animation-timing-function: ease-in-out; }
+  76.1% { transform: translate(-1489px, -691px); animation-timing-function: linear; }
+  77% { transform: translate(-1409px, -692px); animation-timing-function: linear; }
+  77.8% { transform: translate(-1319px, -693px); animation-timing-function: ease-in-out; }
+  78.2% { transform: translate(-1269px, -689px) scale(-1, 1); animation-timing-function: ease-out; }
+  78.3% { transform: translate(-1269px, -688px) scale(-1, 1.01); opacity: 1; animation-timing-function: linear; }
+  78.9% { transform: translate(-1269px, -688px) scale(-1, 1.01); opacity: 0; }
+  88.2% { transform: translate(-1251px, 198px) scale(-1.05, .89); opacity: 0; animation-timing-function: ease-out; }
+  88.7% { transform: translate(-1251px, 198px) scale(-1.05, .89); opacity: 1; animation-timing-function: ease-out; }
+  89.1% { transform: translate(-1251px, 195px) scale(-.99, 1.025); animation-timing-function: ease-in-out; }
+  89.5% { transform: translate(-1251px, 198px) scale(-1, 1); animation-timing-function: linear; }
+  91.2% { transform: translate(-745px, 198px) scale(-1, 1); animation-timing-function: linear; }
+  92.8% { transform: translate(-330px, 198px) scale(-1, 1); animation-timing-function: linear; }
+  94% { transform: translate(0px, 198px) scale(-1, 1); animation-timing-function: ease-in-out; }
+  94.2% { transform: translate(0px, 201px) scale(-1.03, .93); animation-timing-function: cubic-bezier(.2,.7,.3,1); }
+  94.5% { transform: translate(0px, 82px) scale(-.45, 1.05); animation-timing-function: linear; }
+  94.7% { transform: translate(0px, 22px) scale(.7, 1.035); animation-timing-function: cubic-bezier(.55,0,.9,.55); }
+  94.9% { transform: translate(0px, 0px) scale(1.05, .88); animation-timing-function: ease-out; }
+  95.3% { transform: translate(0px, 2px) scale(.985, 1.02); animation-timing-function: ease-in-out; }
+  95.7% { transform: translate(0px, 0px) scale(1, 1); animation-timing-function: ease-in-out; }
+  96.2% { transform: translate(0px, 0px) scale(1.01, .95); opacity: 1; animation-timing-function: linear; }
+  97.4% { transform: translate(0px, 0px) scale(1.01, .95); opacity: 0; }
+  100% { transform: translate(0px, 0px) scale(1.01, .95); opacity: 0; }
+}
+
+/* rope climber: heavy pulls, one slip, resting holds, then a controlled slide down */
+.rope-cat { opacity: 0; animation: h-rope-cat 40s linear infinite; }
+.rope-sway { transform-box: fill-box; transform-origin: 62% 4%; animation: h-rope-sway 2.7s ease-in-out infinite alternate; }
+.rope-tail { transform-box: fill-box; transform-origin: 10% 6%; animation: h-rope-tail 2.3s ease-in-out infinite alternate; }
+.rope-arm { animation: h-rope-reach .42s ease-in-out 13 alternate 14.7s, h-rope-reach .4s ease-in-out 9 alternate 31.5s; }
+.arm-b { animation-direction: alternate-reverse, alternate-reverse; }
+.rope-paw { animation: h-rope-grip .42s ease-in-out 13 alternate-reverse 14.7s, h-rope-grip .4s ease-in-out 9 alternate 31.5s; }
+.paw-h2 { animation-direction: alternate, alternate-reverse; }
+
+@keyframes h-rope-sway { from { transform: rotate(-2deg); } to { transform: rotate(2.3deg); } }
+@keyframes h-rope-tail { from { transform: rotate(-6deg); } to { transform: rotate(7deg); } }
+@keyframes h-rope-reach { from { transform: translateY(-6px); } to { transform: translateY(8px); } }
+@keyframes h-rope-grip { from { transform: translateY(-4px); } to { transform: translateY(5px); } }
+@keyframes h-rope-cat {
+  0% { opacity: 0; transform: translate(1196px, 1265px); }
+  36.2% { opacity: 0; transform: translate(1196px, 1265px); animation-timing-function: linear; }
+  36.7% { opacity: 1; transform: translate(1196px, 1265px); animation-timing-function: cubic-bezier(.25,.6,.35,1); }
+  37.2% { transform: translate(1196px, 1202px); animation-timing-function: ease-out; }
+  37.6% { transform: translate(1196px, 1198px); animation-timing-function: cubic-bezier(.25,.6,.35,1); }
+  38.2% { transform: translate(1196px, 1128px); animation-timing-function: ease-out; }
+  38.7% { transform: translate(1196px, 1124px); animation-timing-function: cubic-bezier(.25,.6,.35,1); }
+  39.3% { transform: translate(1196px, 1052px); animation-timing-function: ease-out; }
+  40.1% { transform: translate(1196px, 1046px); animation-timing-function: cubic-bezier(.25,.6,.35,1); }
+  40.7% { transform: translate(1196px, 978px); animation-timing-function: ease-out; }
+  41.2% { transform: translate(1196px, 972px); animation-timing-function: cubic-bezier(.25,.6,.35,1); }
+  41.8% { transform: translate(1196px, 906px); animation-timing-function: ease-out; }
+  42.3% { transform: translate(1196px, 902px); animation-timing-function: ease-in-out; }
+  42.9% { transform: translate(1196px, 896px); animation-timing-function: cubic-bezier(.6,0,.9,.5); }
+  43.3% { transform: translate(1196px, 946px); animation-timing-function: ease-out; }
+  43.8% { transform: translate(1196px, 958px); animation-timing-function: ease-in-out; }
+  44.3% { transform: translate(1196px, 954px); animation-timing-function: cubic-bezier(.25,.6,.35,1); }
+  45% { transform: translate(1196px, 880px); animation-timing-function: ease-out; }
+  45.5% { transform: translate(1196px, 872px); animation-timing-function: cubic-bezier(.25,.6,.35,1); }
+  46.1% { transform: translate(1196px, 800px); animation-timing-function: ease-out; }
+  46.7% { transform: translate(1196px, 794px); animation-timing-function: cubic-bezier(.25,.6,.35,1); }
+  47.4% { transform: translate(1196px, 718px); animation-timing-function: ease-out; }
+  48.1% { transform: translate(1196px, 712px); animation-timing-function: linear; }
+  48.8% { transform: translate(1196px, 636px); animation-timing-function: ease-out; }
+  49.3% { transform: translate(1196px, 630px); animation-timing-function: cubic-bezier(.25,.6,.35,1); }
+  50% { transform: translate(1196px, 556px); animation-timing-function: ease-out; }
+  50.4% { transform: translate(1196px, 550px); animation-timing-function: cubic-bezier(.25,.6,.35,1); }
+  51% { transform: translate(1196px, 508px); animation-timing-function: ease-out; }
+  51.4% { transform: translate(1196px, 505px); opacity: 1; animation-timing-function: linear; }
+  52% { transform: translate(1196px, 505px); opacity: 0; }
+  78.1% { transform: translate(1196px, 505px); opacity: 0; animation-timing-function: ease-in-out; }
+  78.7% { transform: translate(1196px, 505px); opacity: 1; animation-timing-function: cubic-bezier(.5,0,.85,.55); }
+  79.2% { transform: translate(1196px, 598px); animation-timing-function: cubic-bezier(.15,.65,.3,1); }
+  79.5% { transform: translate(1196px, 620px); animation-timing-function: linear; }
+  80.1% { transform: translate(1196px, 628px); animation-timing-function: cubic-bezier(.5,0,.85,.55); }
+  80.6% { transform: translate(1196px, 722px); animation-timing-function: cubic-bezier(.15,.65,.3,1); }
+  80.9% { transform: translate(1196px, 744px); animation-timing-function: linear; }
+  81.6% { transform: translate(1196px, 752px); animation-timing-function: cubic-bezier(.5,0,.85,.55); }
+  82.1% { transform: translate(1196px, 846px); animation-timing-function: cubic-bezier(.15,.65,.3,1); }
+  82.4% { transform: translate(1196px, 868px); animation-timing-function: linear; }
+  83.1% { transform: translate(1196px, 876px); animation-timing-function: cubic-bezier(.5,0,.85,.55); }
+  83.6% { transform: translate(1196px, 966px); animation-timing-function: cubic-bezier(.15,.65,.3,1); }
+  83.9% { transform: translate(1196px, 988px); animation-timing-function: linear; }
+  84.6% { transform: translate(1196px, 996px); animation-timing-function: cubic-bezier(.5,0,.85,.55); }
+  85.1% { transform: translate(1196px, 1086px); animation-timing-function: cubic-bezier(.15,.65,.3,1); }
+  85.4% { transform: translate(1196px, 1108px); animation-timing-function: linear; }
+  86.1% { transform: translate(1196px, 1116px); animation-timing-function: cubic-bezier(.5,0,.85,.55); }
+  86.6% { transform: translate(1196px, 1198px); animation-timing-function: cubic-bezier(.15,.65,.3,1); }
+  86.9% { transform: translate(1196px, 1220px); animation-timing-function: linear; }
+  87.4% { transform: translate(1196px, 1226px); animation-timing-function: cubic-bezier(.55,0,.9,.6); }
+  87.8% { transform: translate(1196px, 1258px); animation-timing-function: ease-out; }
+  88% { transform: translate(1196px, 1265px); opacity: 1; animation-timing-function: linear; }
+  88.5% { transform: translate(1196px, 1265px); opacity: 0; }
+  100% { transform: translate(1196px, 1265px); opacity: 0; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .hero-in, .hero-ping, .hero-sparkle, .hero-mote, .hero-dot, .hero-cycle-wash { animation: none !important; }
+  .trip-cat, .rope-cat { animation: none !important; opacity: 0 !important; }
+  .trip-bob, .trip-leg, .trip-tail, .trip-shadow, .rope-sway, .rope-tail, .rope-arm, .rope-paw { animation: none !important; }
 }

@@ -522,12 +522,14 @@ export function sceneArt(p = 's', { cycle = false } = {}) {
   </g>`;
 }
 
+import { heroCatDefs, nameRopeSvg, tripCatSvg, ropeCatSvg } from './hero-art.mjs';
+
 // 3840 x 1680 README banner. The same studio scene sits in a rounded panel on the right.
 // In the hero the scene runs its own 40s loop (morning -> noon -> afternoon -> evening -> night)
-// while the cream cat sleeps on its cushion the whole time.
+// while a cream cat wakes, walks to a rope, climbs up to the name, crosses it, climbs back down and curls home.
 export function heroSvg(sceneCss = '', heroCss = '') {
   const p = 'h-';
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="1680" viewBox="0 0 3840 1680" role="img" aria-label="Nirmalya Biswas — small tools, warm ideas. A studio panel cycles by itself from morning to noon, afternoon, evening and night while a cream cat sleeps on its cushion. Open the interactive studio.">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="1680" viewBox="0 0 3840 1680" role="img" aria-label="Nirmalya Biswas — small tools, warm ideas. A studio panel cycles by itself from morning to noon, afternoon, evening and night while a cream cat climbs a rope up to the name, walks across it and comes home. Open the interactive studio.">
   <title>Nirmalya Biswas — Studio 48</title>
   <defs>
     <radialGradient id="hero-glow" cx="76%" cy="42%" r="72%">
@@ -541,7 +543,7 @@ export function heroSvg(sceneCss = '', heroCss = '') {
     <clipPath id="hero-panel-clip"><rect x="1690" y="214" width="1954" height="1270" rx="56"/></clipPath>
     <linearGradient id="hero-fade" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#17120F" stop-opacity=".9"/><stop offset="1" stop-color="#17120F" stop-opacity="0"/>
-    </linearGradient>
+    </linearGradient>${heroCatDefs}
   </defs>
 
   <style>
@@ -616,7 +618,9 @@ ${heroCss}
     <g transform="translate(1600 1090)"><g class="hero-mote" style="animation-delay:-2s"><path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10 Z" fill="#E8B56A"/></g></g>
     <g transform="translate(1270 1546)"><g class="hero-mote" style="animation-delay:-4.4s;animation-duration:8s"><path d="M0 -9 Q1 -1 9 0 Q1 1 0 9 Q-1 1 -9 0 Q-1 -1 0 -9 Z" fill="#E67640"/></g></g>
   </g>
-
+${nameRopeSvg}
+${tripCatSvg}
+${ropeCatSvg}
 </svg>`;
 }
 
