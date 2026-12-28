@@ -399,6 +399,44 @@ const PROJECTS = [{"id":"brandora","num":"01","name":"Brandora","summary":"A liv
     });
   });
 
+  /* ---------- cursor companion: a small cat that pads after the pointer ---------- */
+  const cursorCat = $('#cursorCat');
+  if (cursorCat && !reduced.matches && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    let tx = 0, ty = 0, cx = 0, cy = 0, raf = 0, dir = 1, placed = false;
+    const OFFSET_X = 20;
+    const OFFSET_Y = 18;
+    const tick = () => {
+      raf = 0;
+      const dx = tx - cx;
+      const dy = ty - cy;
+      cx += dx * 0.16;
+      cy += dy * 0.16;
+      if (Math.abs(dx) > 1.5) dir = dx < 0 ? -1 : 1;
+      cursorCat.style.setProperty('--dir', String(dir));
+      cursorCat.style.transform = `translate3d(${cx.toFixed(2)}px, ${cy.toFixed(2)}px, 0) translate(-50%, -50%)`;
+      if (Math.abs(dx) + Math.abs(dy) > 0.6) {
+        cursorCat.classList.add('is-moving');
+        raf = window.requestAnimationFrame(tick);
+      } else {
+        cursorCat.classList.remove('is-moving');
+      }
+    };
+    window.addEventListener('pointermove', (event) => {
+      if (event.pointerType && event.pointerType !== 'mouse' && event.pointerType !== 'pen') return;
+      tx = event.clientX + OFFSET_X;
+      ty = event.clientY + OFFSET_Y;
+      if (!placed) {
+        cx = tx;
+        cy = ty;
+        placed = true;
+        cursorCat.style.transform = `translate3d(${cx}px, ${cy}px, 0) translate(-50%, -50%)`;
+      }
+      cursorCat.classList.add('is-on');
+      if (!raf) raf = window.requestAnimationFrame(tick);
+    }, { passive: true });
+    document.documentElement.addEventListener('mouseleave', () => cursorCat.classList.remove('is-on'));
+  }
+
   /* ---------- start ---------- */
   if (reduced.matches) setCalm(true);
   setLamp('on');

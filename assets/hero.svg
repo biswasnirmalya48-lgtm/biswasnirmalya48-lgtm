@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="1680" viewBox="0 0 3840 1680" role="img" aria-label="Nirmalya Biswas — small tools, warm ideas. A studio panel cycles by itself from morning to noon, afternoon, evening and night while a cream cat climbs the name and leaps back to its cushion. Open the interactive studio.">
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="1680" viewBox="0 0 3840 1680" role="img" aria-label="Nirmalya Biswas — small tools, warm ideas. A studio panel cycles by itself from morning to noon, afternoon, evening and night while a cream cat sleeps on its cushion. Open the interactive studio.">
   <title>Nirmalya Biswas — Studio 48</title>
   <defs>
     <radialGradient id="hero-glow" cx="76%" cy="42%" r="72%">
@@ -203,8 +203,7 @@ text { font-kerning: normal; }
 .hero-cycle .bulb { transition: none; animation: h-bulb 40s linear infinite; }
 .hero-cycle .shade { transition: none; animation: h-shade 40s linear infinite; }
 .hero-cycle .sun-patch { opacity: 0; animation: h-sun-patch 40s linear infinite; }
-.hero-cycle .cat { animation: h-scene-cat 40s linear infinite; }
-.hero-cycle .zzz { opacity: 0; animation: h-zzz-vis 40s linear infinite; }
+/* the cat sleeps on its cushion for the whole loop; its breath, tail and zzz keep moving */
 
 @keyframes h-sky-morning {
   0%, 17.5% { opacity: 1; } 20% { opacity: 0; } 97.5% { opacity: 0; } 100% { opacity: 1; }
@@ -266,12 +265,6 @@ text { font-kerning: normal; }
   0%, 17% { opacity: .055; } 22%, 37% { opacity: 0; } 42%, 56% { opacity: .06; }
   61%, 77% { opacity: .11; } 82%, 97% { opacity: 0; } 100% { opacity: .055; }
 }
-@keyframes h-scene-cat {
-  0%, 20.4% { opacity: 1; } 21%, 93.2% { opacity: 0; } 94%, 100% { opacity: 1; }
-}
-@keyframes h-zzz-vis {
-  0%, 20% { opacity: 1; } 21%, 93.2% { opacity: 0; } 94%, 100% { opacity: 1; }
-}
 
 /* ---------- small moving details inside the scene ---------- */
 .hero-cycle .sun-rays { transform-box: view-box; animation: h-spin-slow 160s linear infinite; }
@@ -309,54 +302,8 @@ text { font-kerning: normal; }
   100% { transform: translate(12px, -26px) scale(1.1); opacity: 0; }
 }
 
-/* ---------- the name climber: wakes, leaves the cushion, climbs "Nirmalya", leaps home ---------- */
-.name-cat { opacity: 0; animation: h-cat-trip 40s linear infinite; }
-.name-cat-bob { animation: h-cat-bob .31s ease-in-out infinite alternate; }
-.name-cat-leg { transform-box: fill-box; transform-origin: 50% 0%; animation: h-cat-walk .62s ease-in-out infinite alternate; }
-.name-cat-leg.l2,
-.name-cat-leg.l3 { animation-direction: alternate-reverse; }
-.name-cat-tail { transform-box: fill-box; transform-origin: 4% 74%; animation: h-cat-tail 1.5s ease-in-out infinite alternate; }
-
-@keyframes h-cat-bob { from { transform: translateY(0); } to { transform: translateY(-3.5px); } }
-@keyframes h-cat-walk { from { transform: rotate(-17deg); } to { transform: rotate(17deg); } }
-@keyframes h-cat-tail { from { transform: rotate(-8deg); } to { transform: rotate(13deg); } }
-@keyframes h-cat-trip {
-  0%, 20% { opacity: 0; transform: translate(0, 0); }
-  20.8% { opacity: 1; transform: translate(0, 0); }
-  22.5% { opacity: 1; transform: translate(-99px, 103px); }
-  25% { opacity: 1; transform: translate(-239px, 195px); }
-  29% { opacity: 1; transform: translate(-519px, 201px); }
-  32% { opacity: 1; transform: translate(-759px, 201px); }
-  35% { opacity: 1; transform: translate(-889px, 123px); }
-  38% { opacity: 1; transform: translate(-1029px, -117px); }
-  41% { opacity: 1; transform: translate(-1219px, -357px); }
-  44% { opacity: 1; transform: translate(-1274px, -557px); }
-  47% { opacity: 1; transform: translate(-1319px, -693px); }
-  50% { opacity: 1; transform: translate(-1409px, -692px); }
-  52% { opacity: 1; transform: translate(-1489px, -691px); }
-  54% { opacity: 1; transform: translate(-1547px, -749px); }
-  56% { opacity: 1; transform: translate(-1599px, -692px); }
-  59% { opacity: 1; transform: translate(-1729px, -691px); }
-  62% { opacity: 1; transform: translate(-1879px, -691px); }
-  64.5% { opacity: 1; transform: translate(-1969px, -691px); }
-  66.5% { opacity: 1; transform: translate(-2024px, -745px); }
-  69% { opacity: 1; transform: translate(-2119px, -746px); }
-  71%, 73% { opacity: 1; transform: translate(-2179px, -746px); }
-  75.5% { opacity: 1; transform: translate(-1989px, -657px); }
-  78.5% { opacity: 1; transform: translate(-1659px, -397px); }
-  81.5% { opacity: 1; transform: translate(-1339px, -197px); }
-  84.5% { opacity: 1; transform: translate(-1049px, 23px); }
-  87% { opacity: 1; transform: translate(-759px, 193px); }
-  89.5% { opacity: 1; transform: translate(-279px, 188px); }
-  91.5% { opacity: 1; transform: translate(-59px, 63px); }
-  93% { opacity: 1; transform: translate(0, 0); }
-  94%, 100% { opacity: 0; transform: translate(0, 0); }
-}
-
 @media (prefers-reduced-motion: reduce) {
   .hero-in, .hero-ping, .hero-sparkle, .hero-mote, .hero-dot, .hero-cycle-wash { animation: none !important; }
-  .name-cat { animation: none !important; opacity: 0 !important; }
-  .name-cat-leg, .name-cat-tail, .name-cat-bob { animation: none !important; }
 }
 
   </style>
@@ -920,40 +867,4 @@ text { font-kerning: normal; }
     <g transform="translate(1270 1546)"><g class="hero-mote" style="animation-delay:-4.4s;animation-duration:8s"><path d="M0 -9 Q1 -1 9 0 Q1 1 0 9 Q-1 1 -9 0 Q-1 -1 0 -9 Z" fill="#E67640"/></g></g>
   </g>
 
-  <!-- the name climber: sits on the cushion, wakes, climbs the right side of the name, walks across the tops of the letters, leaps home -->
-  <g class="name-cat" aria-hidden="true">
-    <g transform="translate(2419 1157)">
-      <g transform="scale(1.15)">
-        <ellipse cx="0" cy="4" rx="46" ry="8" fill="#000000" opacity=".28"/>
-        <g class="name-cat-bob">
-          <g class="name-cat-tail">
-            <path d="M44 -56 C 82 -62 98 -94 78 -116" fill="none" stroke="#2B1D16" stroke-width="20" stroke-linecap="round"/>
-            <path d="M44 -56 C 82 -62 98 -94 78 -116" fill="none" stroke="#E8D6C0" stroke-width="14.5" stroke-linecap="round"/>
-          </g>
-          <g transform="translate(34 -28)"><g class="name-cat-leg l1"><rect x="-6.5" y="0" width="13" height="30" rx="6.5" fill="#F0E3D1" stroke="#2B1D16" stroke-width="2.4"/></g></g>
-          <g transform="translate(-27 -28)"><g class="name-cat-leg l2"><rect x="-6.5" y="0" width="13" height="30" rx="6.5" fill="#F0E3D1" stroke="#2B1D16" stroke-width="2.4"/></g></g>
-          <g transform="translate(22 -28)"><g class="name-cat-leg l3"><rect x="-6.5" y="0" width="13" height="30" rx="6.5" fill="#E8D6C0" stroke="#2B1D16" stroke-width="2.4"/></g></g>
-          <g transform="translate(-40 -28)"><g class="name-cat-leg l4"><rect x="-6.5" y="0" width="13" height="30" rx="6.5" fill="#E8D6C0" stroke="#2B1D16" stroke-width="2.4"/></g></g>
-          <ellipse cx="0" cy="-49" rx="57" ry="29" fill="#EADAC5" stroke="#2B1D16" stroke-width="3"/>
-          <ellipse cx="-4" cy="-40" rx="37" ry="14" fill="#F4E8D8" opacity=".65"/>
-          <path d="M15 -74 Q20 -64 17 -54 M28 -73 Q33 -62 30 -51 M41 -69 Q45 -60 43 -49" fill="none" stroke="#D6BC9D" stroke-width="5" stroke-linecap="round" opacity=".8"/>
-          <g transform="translate(-57 -62)">
-            <path d="M-20 -10 L-28 -40 L-5 -26 Z" fill="#F0E3D1" stroke="#2B1D16" stroke-width="3" stroke-linejoin="round"/>
-            <path d="M-19 -17 L-23 -32 L-10 -25 Z" fill="#D9886A"/>
-            <path d="M5 -27 L20 -41 L21 -10 Z" fill="#F0E3D1" stroke="#2B1D16" stroke-width="3" stroke-linejoin="round"/>
-            <path d="M9 -28 L17 -35 L17 -20 Z" fill="#D9886A"/>
-            <circle cx="0" cy="0" r="25" fill="#F0E3D1" stroke="#2B1D16" stroke-width="3"/>
-            <path d="M6 -24 Q21 -21 23 -4 Q13 -8 6 -24 Z" fill="#D99668" opacity=".85"/>
-            <ellipse cx="-9" cy="-3" rx="3.2" ry="4.4" fill="#2B1D16"/>
-            <ellipse cx="8" cy="-3" rx="3.2" ry="4.4" fill="#2B1D16"/>
-            <circle cx="-8" cy="-4.5" r="1" fill="#FFF7EA"/>
-            <circle cx="9" cy="-4.5" r="1" fill="#FFF7EA"/>
-            <path d="M-3 7 L2 7 L0 10 Z" fill="#C57B62"/>
-            <path d="M-1 10 Q-5 15 -11 14 M-1 10 Q3 15 9 14" fill="none" stroke="#6E5040" stroke-width="2.2" stroke-linecap="round"/>
-            <path d="M-10 8 L-36 4 M-10 11 L-38 11 M-9 14 L-34 19 M12 8 L32 6 M12 12 L32 14" stroke="#F6EBDD" stroke-width="1.8" stroke-linecap="round" opacity=".55"/>
-          </g>
-        </g>
-      </g>
-    </g>
-  </g>
 </svg>

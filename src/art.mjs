@@ -524,10 +524,10 @@ export function sceneArt(p = 's', { cycle = false } = {}) {
 
 // 3840 x 1680 README banner. The same studio scene sits in a rounded panel on the right.
 // In the hero the scene runs its own 40s loop (morning -> noon -> afternoon -> evening -> night)
-// and an outlined cream cat wakes, leaves the cushion, climbs the name and leaps back home.
+// while the cream cat sleeps on its cushion the whole time.
 export function heroSvg(sceneCss = '', heroCss = '') {
   const p = 'h-';
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="1680" viewBox="0 0 3840 1680" role="img" aria-label="Nirmalya Biswas — small tools, warm ideas. A studio panel cycles by itself from morning to noon, afternoon, evening and night while a cream cat climbs the name and leaps back to its cushion. Open the interactive studio.">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="1680" viewBox="0 0 3840 1680" role="img" aria-label="Nirmalya Biswas — small tools, warm ideas. A studio panel cycles by itself from morning to noon, afternoon, evening and night while a cream cat sleeps on its cushion. Open the interactive studio.">
   <title>Nirmalya Biswas — Studio 48</title>
   <defs>
     <radialGradient id="hero-glow" cx="76%" cy="42%" r="72%">
@@ -617,42 +617,6 @@ ${heroCss}
     <g transform="translate(1270 1546)"><g class="hero-mote" style="animation-delay:-4.4s;animation-duration:8s"><path d="M0 -9 Q1 -1 9 0 Q1 1 0 9 Q-1 1 -9 0 Q-1 -1 0 -9 Z" fill="#E67640"/></g></g>
   </g>
 
-  <!-- the name climber: sits on the cushion, wakes, climbs the right side of the name, walks across the tops of the letters, leaps home -->
-  <g class="name-cat" aria-hidden="true">
-    <g transform="translate(2419 1157)">
-      <g transform="scale(1.15)">
-        <ellipse cx="0" cy="4" rx="46" ry="8" fill="#000000" opacity=".28"/>
-        <g class="name-cat-bob">
-          <g class="name-cat-tail">
-            <path d="M44 -56 C 82 -62 98 -94 78 -116" fill="none" stroke="#2B1D16" stroke-width="20" stroke-linecap="round"/>
-            <path d="M44 -56 C 82 -62 98 -94 78 -116" fill="none" stroke="#E8D6C0" stroke-width="14.5" stroke-linecap="round"/>
-          </g>
-          <g transform="translate(34 -28)"><g class="name-cat-leg l1"><rect x="-6.5" y="0" width="13" height="30" rx="6.5" fill="#F0E3D1" stroke="#2B1D16" stroke-width="2.4"/></g></g>
-          <g transform="translate(-27 -28)"><g class="name-cat-leg l2"><rect x="-6.5" y="0" width="13" height="30" rx="6.5" fill="#F0E3D1" stroke="#2B1D16" stroke-width="2.4"/></g></g>
-          <g transform="translate(22 -28)"><g class="name-cat-leg l3"><rect x="-6.5" y="0" width="13" height="30" rx="6.5" fill="#E8D6C0" stroke="#2B1D16" stroke-width="2.4"/></g></g>
-          <g transform="translate(-40 -28)"><g class="name-cat-leg l4"><rect x="-6.5" y="0" width="13" height="30" rx="6.5" fill="#E8D6C0" stroke="#2B1D16" stroke-width="2.4"/></g></g>
-          <ellipse cx="0" cy="-49" rx="57" ry="29" fill="#EADAC5" stroke="#2B1D16" stroke-width="3"/>
-          <ellipse cx="-4" cy="-40" rx="37" ry="14" fill="#F4E8D8" opacity=".65"/>
-          <path d="M15 -74 Q20 -64 17 -54 M28 -73 Q33 -62 30 -51 M41 -69 Q45 -60 43 -49" fill="none" stroke="#D6BC9D" stroke-width="5" stroke-linecap="round" opacity=".8"/>
-          <g transform="translate(-57 -62)">
-            <path d="M-20 -10 L-28 -40 L-5 -26 Z" fill="#F0E3D1" stroke="#2B1D16" stroke-width="3" stroke-linejoin="round"/>
-            <path d="M-19 -17 L-23 -32 L-10 -25 Z" fill="#D9886A"/>
-            <path d="M5 -27 L20 -41 L21 -10 Z" fill="#F0E3D1" stroke="#2B1D16" stroke-width="3" stroke-linejoin="round"/>
-            <path d="M9 -28 L17 -35 L17 -20 Z" fill="#D9886A"/>
-            <circle cx="0" cy="0" r="25" fill="#F0E3D1" stroke="#2B1D16" stroke-width="3"/>
-            <path d="M6 -24 Q21 -21 23 -4 Q13 -8 6 -24 Z" fill="#D99668" opacity=".85"/>
-            <ellipse cx="-9" cy="-3" rx="3.2" ry="4.4" fill="#2B1D16"/>
-            <ellipse cx="8" cy="-3" rx="3.2" ry="4.4" fill="#2B1D16"/>
-            <circle cx="-8" cy="-4.5" r="1" fill="#FFF7EA"/>
-            <circle cx="9" cy="-4.5" r="1" fill="#FFF7EA"/>
-            <path d="M-3 7 L2 7 L0 10 Z" fill="#C57B62"/>
-            <path d="M-1 10 Q-5 15 -11 14 M-1 10 Q3 15 9 14" fill="none" stroke="#6E5040" stroke-width="2.2" stroke-linecap="round"/>
-            <path d="M-10 8 L-36 4 M-10 11 L-38 11 M-9 14 L-34 19 M12 8 L32 6 M12 12 L32 14" stroke="#F6EBDD" stroke-width="1.8" stroke-linecap="round" opacity=".55"/>
-          </g>
-        </g>
-      </g>
-    </g>
-  </g>
 </svg>`;
 }
 

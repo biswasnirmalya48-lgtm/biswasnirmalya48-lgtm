@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://biswasnirmalya48-lgtm.github.io/biswasnirmalya48-lgtm/">
-  <img width="100%" src="./assets/hero.svg?v=2" alt="Nirmalya Biswas — Small tools. Warm ideas. A studio scene that moves by itself from morning to noon, afternoon, evening and night, while a cream cat wakes, climbs the name and leaps back to its cushion. Click to open the interactive studio." />
+  <img width="100%" src="./assets/hero.svg?v=3" alt="Nirmalya Biswas — Small tools. Warm ideas. A studio scene that moves by itself from morning to noon, afternoon, evening and night, while a cream cat sleeps on its cushion. Click to open the interactive studio." />
 </a>
 
 <p>
@@ -17,7 +17,7 @@ I study B.Tech CSE (AIML) at IEM Kolkata and learn by building. I turn small pro
 
 I work mostly with **React, TypeScript, Vite and Tailwind**, add **AI** only where it helps, and ship on **Vercel** with Firebase or Supabase.
 
-The scene above moves by itself from morning to noon, afternoon, evening and night. The cat wakes, climbs the name and leaps back to its cushion. Step into the studio to take over: change the light, switch on the lamp, water the plant, say hello to the cat, and watch selected work appear on the monitor.
+The scene above moves by itself from morning to noon, afternoon, evening and night. The cat sleeps on its cushion through it all. Step into the studio to take over: change the light, switch on the lamp, water the plant, say hello to the cat, and watch selected work appear on the monitor.
 
 ## Selected work
 

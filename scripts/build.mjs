@@ -87,6 +87,37 @@ const chip = (object, label) => `<button type="button" data-object="${object}">$
 const faviconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="18" fill="#17120F"/><text x="32" y="44" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle" fill="#F5ECDF">N</text><circle cx="49" cy="16" r="5" fill="#E9AE62"/></svg>`;
 const favicon = `data:image/svg+xml,${encodeURIComponent(faviconSvg)}`;
 
+/* ---------- cursor companion: a small cat that pads after the pointer ---------- */
+const cursorCat = `<div class="cursor-cat" id="cursorCat" aria-hidden="true">
+    <svg viewBox="0 0 68 62" fill="none">
+      <ellipse cx="34" cy="57" rx="22" ry="3.6" fill="#17120F" opacity=".2"/>
+      <g class="cursor-cat-trot">
+        <g class="cursor-cat-tail">
+          <path d="M17 40 C 7 42 3 32 6 22" stroke="#2B1D16" stroke-width="8.5" stroke-linecap="round"/>
+          <path d="M17 40 C 7 42 3 32 6 22" stroke="#E8D6C0" stroke-width="5.2" stroke-linecap="round"/>
+        </g>
+        <rect x="21" y="43" width="7" height="14" rx="3.5" fill="#E8D6C0" stroke="#2B1D16" stroke-width="2.4"/>
+        <rect x="40" y="43" width="7" height="14" rx="3.5" fill="#E8D6C0" stroke="#2B1D16" stroke-width="2.4"/>
+        <ellipse cx="33" cy="38" rx="21" ry="13" fill="#F0E3D1" stroke="#2B1D16" stroke-width="2.6"/>
+        <ellipse cx="31" cy="42" rx="13" ry="5" fill="#F8EEE0" opacity=".75"/>
+        <path d="M24 30 Q27 34 25 38 M32 29 Q35 33 33 37 M40 30 Q43 34 41 38" stroke="#D6BC9D" stroke-width="2.2" stroke-linecap="round" opacity=".85"/>
+        <path d="M41 20 L39 7 L50 15 Z" fill="#F0E3D1" stroke="#2B1D16" stroke-width="2.6" stroke-linejoin="round"/>
+        <path d="M42 16 L41 10 L46 14 Z" fill="#D9886A"/>
+        <path d="M53 15 L61 7 L62 21 Z" fill="#F0E3D1" stroke="#2B1D16" stroke-width="2.6" stroke-linejoin="round"/>
+        <path d="M55 15 L59 11 L60 17 Z" fill="#D9886A"/>
+        <circle cx="51" cy="25" r="13.5" fill="#F0E3D1" stroke="#2B1D16" stroke-width="2.6"/>
+        <path d="M53 11.5 Q62 14 64 25 Q57 21 53 11.5 Z" fill="#D99668" opacity=".85"/>
+        <ellipse cx="46" cy="24" rx="1.9" ry="2.8" fill="#2B1D16"/>
+        <ellipse cx="56" cy="24" rx="1.9" ry="2.8" fill="#2B1D16"/>
+        <circle cx="46.6" cy="23" r=".7" fill="#FFF7EA"/>
+        <circle cx="56.6" cy="23" r=".7" fill="#FFF7EA"/>
+        <path d="M49.5 28.5 L53 28.5 L51.3 30.5 Z" fill="#C57B62"/>
+        <path d="M51.3 30.5 Q49 33.5 45.5 32.5 M51.3 30.5 Q53.5 33.5 57 32.5" stroke="#6E5040" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M43 29 L36 26.5 M43 31 L35 32 M57 29 L63 27.5 M58 31 L64 33" stroke="#F6EBDD" stroke-width="1.2" stroke-linecap="round" opacity=".7"/>
+      </g>
+    </svg>
+  </div>`;
+
 /* ---------- docs/index.html ---------- */
 const html = `<!doctype html>
 <html lang="en" class="no-js">
@@ -241,6 +272,8 @@ const html = `<!doctype html>
     <p>© 2026 Nirmalya Biswas. Built with care in Kolkata.</p>
     <div><a href="#top">Back to top ↑</a> <span class="sep">·</span> <a href="https://github.com/biswasnirmalya48-lgtm/biswasnirmalya48-lgtm" target="_blank" rel="noreferrer">Source</a></div>
   </footer>
+
+  ${cursorCat}
 
   <script src="./studio.js" defer></script>
 </body>

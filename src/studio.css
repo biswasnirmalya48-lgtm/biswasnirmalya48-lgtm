@@ -323,9 +323,25 @@ button { font: inherit; color: inherit; }
 @keyframes markFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
 @keyframes markPulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.25); opacity: 0.65; } }
 
+/* cursor companion: a small cat that pads after the pointer */
+.cursor-cat {
+  position: fixed; left: 0; top: 0; width: 58px; height: 53px; z-index: 60;
+  pointer-events: none; opacity: 0; transition: opacity 0.3s ease; will-change: transform;
+  filter: drop-shadow(0 8px 10px rgba(23, 18, 15, 0.22));
+}
+.cursor-cat.is-on { opacity: 1; }
+.cursor-cat svg { display: block; width: 100%; height: 100%; overflow: visible; transform: scaleX(var(--dir, 1)); transition: transform 0.22s ease; }
+.cursor-cat-tail { transform-box: fill-box; transform-origin: 20% 85%; animation: cc-tail 0.9s ease-in-out infinite alternate; }
+.cursor-cat-trot { transform-box: fill-box; transform-origin: 50% 100%; animation: cc-trot 0.26s ease-in-out infinite alternate; animation-play-state: paused; }
+.cursor-cat.is-moving .cursor-cat-trot { animation-play-state: running; }
+@keyframes cc-tail { from { transform: rotate(-10deg); } to { transform: rotate(14deg); } }
+@keyframes cc-trot { from { transform: translateY(0) rotate(-3deg); } to { transform: translateY(-4px) rotate(3deg); } }
+@media (hover: none), (pointer: coarse) { .cursor-cat { display: none; } }
+
 /* calm mode: pause ambient motion inside the scene, keep every control usable */
 html.calm .scene-svg *,
-html.calm .hotspot::before { animation-play-state: paused !important; }
+html.calm .hotspot::before,
+html.calm .cursor-cat-trot { animation-play-state: paused !important; }
 html.calm .scene-svg .screen-content.is-swapping { animation: none !important; opacity: 1 !important; transform: none !important; }
 html.calm .info-panel .panel-body { animation: none !important; }
 
@@ -410,4 +426,5 @@ html.calm .info-panel .panel-body { animation: none !important; }
   .btn, .work-card, .work-mark, .work-card h3 a span, .nav-out span, .p-btn { transition: none !important; }
   .btn:hover, .work-card:hover, .work-mark, .work-card:hover .work-mark { transform: none !important; }
   .work-card:hover .mark-sun, .work-card:hover .mark-float, .work-card:hover .mark-pulse { animation: none !important; }
+  .cursor-cat { display: none !important; }
 }
